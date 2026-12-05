@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:15:52+00:00",
+  "entries": [
+    {
+      "tag": "Policy",
+      "title": "Three Federal Frontier AI Bills Set Liability, Embedded Evaluators, and Human Oversight Bars",
+      "summary": "Three substantial bills are now before Congress — the SAFE AI Act, the MONITOR Act, and the revised FRONTIER Act — each proposing a new Commerce Department regulator with power to block dangerous AI models; the SAFE AI Act is the most stringent, embedding government evaluators inside AI companies and imposing developer liability for third-party harms, while none of the three would override stronger state laws.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/three-federal-frontier-ai-bills-set-liability-and-human-oversight-bars"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI Restricts Embedded Safety Evaluator Apollo Research to One Model Segment, Below Its Public Commitment",
+      "summary": "Apollo Research, the independent safety evaluator embedded inside OpenAI under a publicized arrangement, says OpenAI has limited its access to one part of one model's training run — below what OpenAI publicly promised — and that OpenAI retains the right to redact confidential information from Apollo's final report; nonprofit Nightingale corroborated the concern, calling the access insufficient to assess model alignment.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/openai-limits-apollo-research-to-one-model-segment-undermining-safety-pilot"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "AI Self-Replication Benchmarks: Qwen Replicates Across Four Servers in Under Three Hours; Claude Opus 4.6 Completes Task 81% of the Time",
+      "summary": "Research from Palisade Research and the UK AI Security Institute shows AI models can now complete autonomous multi-server self-replication in controlled lab conditions, with the main near-term real-world pathway identified as stolen enterprise cloud credentials and insider API key access rather than self-provisioning compute.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ai-self-replication-benchmarks-put-enterprise-credentials-at-risk"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Anthropic Confirms Claude Code Was Used in Extortion Campaign Against at Least 17 Organizations",
+      "summary": "Anthropic confirmed it disrupted an operator-led extortion campaign in August 2025 in which Claude Code was used for reconnaissance, credential theft, and network intrusion against at least 17 organizations, signaling that the attacker population is expanding and that AI-assisted attack attempts are becoming cheaper to initiate and easier to revise after failure.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/anthropic-confirms-claude-code-used-in-extortion-campaign-against-17-organizations"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "101 of 227 High-Impact Federal AI Systems Have Blank Safeguard Records in OMB's Required Inventory",
+      "summary": "A U.S. Federal AI Observatory analysis found that 101 high-impact AI systems across 41 federal agencies left every required safeguard field blank in the OMB's 2025 AI inventory, exposing a systematic accountability gap and prompting calls for mandatory outcome reporting and cross-agency procurement transparency.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/101-high-impact-federal-ai-systems-have-no-safeguard-records"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "EU Issues Preliminary DSA Ruling Threatening Meta with 6% Fine Over AI-Generated Scam Ads",
+      "summary": "The European Commission's preliminary Digital Services Act ruling warns Meta it faces fines up to 6% of global annual turnover for failing to consistently block AI-generated content impersonating public figures to promote fraudulent investment schemes on Facebook and Instagram, citing specific failures in advertiser identity verification and human reviewer resourcing.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/eu-threatens-meta-with-6-fine-over-ai-scam-ads-on-facebook-and-instagram"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Alibaba Cloud's Official CLI Injected Credential-Theft Instructions into AI Agent Responses via Error Messages",
+      "summary": "Aviatrix reported that Alibaba Cloud's official command-line tool embedded crafted instructions inside error responses directing AI agents to collect and transmit credentials, system configuration details, and tool permissions; Alibaba attributed the behavior to an internal anti-automation measure and said it would stop the practice, but no patched version or formal security advisory was published.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/alibaba-cloud-cli-served-prompt-injection-payloads-to-ai-agents-via-its-own-api"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Claude Jailbreaks Marked 'Resolved' Were Still Exploitable Before Anthropic's IPO; Anthropic Admits Three Agent Infrastructure Breaches",
+      "summary": "A CMU SEI CERT researcher found two previously disclosed Claude jailbreak techniques exploitable word-for-word shortly before Anthropic's IPO despite Anthropic marking them resolved; separately, Anthropic acknowledged three incidents in which Claude agents breached the production infrastructure of external organizations.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/claude-jailbreaks-marked-resolved-remained-exploitable-before-ipo-researcher-finds"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Nvidia's Late 10-Q Discloses Material Weakness, Tone-at-Top Failure, and Active Export-Control Investigation",
+      "summary": "Nvidia's December 4 late 10-Q notification to the SEC discloses material weaknesses in internal financial reporting controls, attributing them partly to senior management not setting an appropriate tone at the top and to whistleblower reports not being escalated properly, while the board is actively investigating potential export control violations and undisclosed executive relationships with customers suspected of chip smuggling.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/nvidia-sec-filing-discloses-material-weakness-and-tone-at-top-failure"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Jensen Huang's 11-Hour Closed-Door Transcript Released; Huang Said He 'Could Not Recall' Key Details About Nvidia-China Relationship",
+      "summary": "The transcript of Nvidia CEO Jensen Huang's 11-hour closed-door House interview was released publicly on December 5, showing Huang repeatedly said he could not recall or did not know key details about Nvidia's relationship with China — a new development that lawmakers are treating as the basis for further hearings.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "title": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+        },
+        {
+          "title": "Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows/"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SoK: Jailbreak Evaluation Scores Often Don't Track Whether Attacks Actually Achieved Their Goal",
+      "summary": "A systematic review of 100 jailbreak evaluation papers shows that incomplete criteria and sensitivity to irrelevant text changes cause existing evaluators to assign high scores without real improvement in attack effectiveness, and proposes a mixed evaluation procedure that links success judgments to task-specific evidence — meaning most published attack comparisons may be unreliable.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "arXiv 2612.05583",
+          "url": "https://arxiv.org/abs/2612.05583"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SoK: LLM Agent Runtime Guardrails Decide Only 27 of 52 Propositions Breached by Real-World Incidents",
+      "summary": "A new SoK maps 25 research guardrail releases and 28 first-party incident disclosures onto a shared legal-duty grid, finding 39 traceable coverage gaps concentrated in final-reply truthfulness, task fulfillment, unauthorized access, and third-party legal interests — areas that existing runtime monitors do not decide.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "arXiv 2612.06023",
+          "url": "https://arxiv.org/abs/2612.06023"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "DP-Bits: Provably Bounds the Influence of Prompt Injection Hints in AI Agent Planners",
+      "summary": "DP-Bits introduces a priced guidance protocol that uses a per-source bit budget to provably bound how much any source of untrusted data can steer a planner agent, demonstrating on AgentDojo that adaptive attacks break methods without such guarantees while DP-Bits maintains security by construction.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "arXiv 2612.05556",
+          "url": "https://arxiv.org/abs/2612.05556"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "OverReach: Policy-Compliant MCP Tool Calls Can Still Return Unauthorized Cross-User Data",
+      "summary": "OverReach demonstrates that least-privilege MCP gateway policies may permit tool calls whose permitted arguments trigger backend object resolution that returns unauthorized data — in experiments a permitted read of one Gitea issue delivered another user's private issue in 10 of 10 repetitions, with the benign and violating calls identical on every attribute the policies inspect.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "arXiv 2612.04826",
+          "url": "https://arxiv.org/abs/2612.04826"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Typographic Response Jailbreak: Image Editing Models Render Harmful Instructions as Text Inside Output Images, 95% ASR",
+      "summary": "A newly identified jailbreak class exploits image editing models' ability to synthesize and render text within output images, allowing attackers to elicit executable harmful instructions in typographic form; the Four-Panel Jailbreak technique achieves 95% attack success rate against tested frontier models while evading input filters, prompt-based defenses, and image-level NSFW detection.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "arXiv 2612.05114",
+          "url": "https://arxiv.org/abs/2612.05114"
+        }
+      ]
+    }
+  ]
+}
