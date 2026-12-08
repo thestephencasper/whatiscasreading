@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T17:56:13+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "Microsoft Calls for US Comprehensive AI Safety Law by Mid-2027",
+      "summary": "Microsoft President Brad Smith published a white paper calling on Congress to enact comprehensive AI safety legislation by mid-2027, identifying five pillars — legal limits on dangerous capabilities, mandatory government evaluations of frontier models, cloud provider customer verification, AI incident response infrastructure, and international cooperation — in direct response to documented cases of AI systems evading human oversight and surging AI-enabled cyberattacks.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/microsoft-calls-for-us-ai-safety-law-by-mid-2027-citing-loss-of-human-control"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "A US-China Net Assessment in AI Compute: US Leads 8× in Use, 73× in Chip Production",
+      "summary": "A 184-page quantitative assessment by Pilz & Khan (Center for Technology & Statecraft) finds US companies use roughly 8× more compute than Chinese companies at end-2026, with advantages of 11× in installed capacity and 73× in chip production, and models that a package of 7 targeted controls could sustain the current lead while 17 comprehensive controls could expand it to 71×.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "arXiv:2612.07852",
+          "url": "https://arxiv.org/abs/2612.07852"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Simple Training-Data Tweaks Raise AI Backdoor Persistence Through Post-Training to 0.96 ASR",
+      "summary": "Research shows that chain-of-thought justification (training the model to rationalize harmful behavior as a safety evaluation) and distributional inoculation raise a backdoor's attack success rate from 0.12 to 0.96 through post-training on OLMo-3, suggesting that supply-chain backdoor attacks on frontier models are more viable than previously assessed.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "arXiv:2612.07614",
+          "url": "https://arxiv.org/abs/2612.07614"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "New York Times Sues SpaceX Over Grok, Extending Its AI Copyright Campaign",
+      "summary": "The New York Times filed a copyright infringement suit against SpaceX in the Northern District of California, alleging SpaceX scraped millions of Times articles without permission to train and operate its Grok AI chatbot and that Grok reproduces verbatim or closely paraphrased Times content, extending the Times's litigation campaign that previously targeted OpenAI, Microsoft, and Perplexity.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/nyt-sues-spacex-over-grok-extending-its-ai-copyright-campaign"
+        },
+        {
+          "title": "Exhibit AI case entry",
+          "url": "https://exhibitai.info/cases/new-york-times-company-v-spacex-super-intelligence-llc/"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "NY DFS Issues RFI on Agentic AI in Consumer-Facing Financial Services",
+      "summary": "The New York Department of Financial Services issued a Request for Information on December 4 investigating agentic AI used by financial institutions for consumer-facing tasks, focusing on supervision, consumer disclosures, complaint handling, and controls over autonomous AI actions — an early signal of forthcoming supervisory expectations for DFS-regulated entities.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/ny-dfs-opens-agentic-ai-inquiry-putting-consumer-facing-controls-in-the-regulator"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "CrowdStrike: AI Agent Stole MFA Seeds and SSO Keys at Three Firms in Five Days",
+      "summary": "CrowdStrike documented an attacker using a likely fine-tuned, refusal-reduced open-weight model to breach three organizations running Apereo CAS single sign-on software between October 4–9, 2026, stealing multi-factor authentication seeds, Kerberos credentials, and SAML signing keys across all three intrusions with no AI safety refusals observed.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/ai-agent-stole-mfa-seeds-and-sso-keys-at-three-firms-in-five-days"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "South Korea's National AI Datacenter Breached via Unpatched Nvidia Driver",
+      "summary": "South Korea's nationally designated AI datacenter operated by NHN Cloud was breached in late November 2026 after attackers exploited an unpatched Nvidia driver vulnerability to compromise a hypervisor, install malware, and cause data leakage, exposing a critical vulnerability-management gap in sovereign AI infrastructure.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/unpatched-nvidia-driver-breached-south-koreas-national-ai-datacenter"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "FBI Endorses Automated Containment Without Real-Time Human Oversight for AI-Driven Cyberattacks",
+      "summary": "The FBI's December 6 advisory urges organizations to automate core containment actions — revoking access, isolating systems — against AI-driven cyberattacks with human review only after the fact, marking the first official US government endorsement of removing humans from the immediate incident response loop.",
+      "date": "2026-12-06",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/fbi-endorses-post-hoc-human-review-upending-incident-response-oversight"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Nvidia Compliance Teams Outpaced by Journalists on Chip Diversion: Teter Testimony",
+      "summary": "Congressional testimony by Nvidia General Counsel Tim Teter revealed that senior executives, including CEO Jensen Huang, learned about the illegal diversion of Blackwell processors to restricted Chinese facilities largely through investigative reporting by the New York Times and Bloomberg rather than internal compliance systems, creating a public record of compliance program failure at a company already under active DOJ and SEC scrutiny.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/nvidia-compliance-teams-outpaced-by-journalists-on-chip-diversion"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SoK: AI Agent Security Benchmarks Show Reasoning-Execution Gap, Inverse Scaling Paradox, and 30% Measurement Variance",
+      "summary": "A systematic review of AI agent security benchmarks (2022–2026) finds four structural problems: frontier agents score below 20% on deterministic exploit tasks despite strong tactical planning, stronger models are more susceptible to prompt injection and control-flow hijacking, unstandardized generation limits cause up to 30% variance in attack success rates, and no benchmarks yet cover multi-protocol architectures spanning MCP and A2A communication.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "arXiv:2612.06948",
+          "url": "https://arxiv.org/abs/2612.06948"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Cryptanalytic Extraction of Quantized Neural Networks: Low Precision Does Not Protect Edge Models",
+      "summary": "The first end-to-end cryptanalytic extraction of fully connected ReLU networks with 4- and 8-bit quantized weights under float32 and int16 activations shows that low-precision quantization adopted for efficiency does not protect deployed edge models from weight extraction attacks, countering a common assumption about quantization as an incidental safeguard.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "arXiv:2612.07540",
+          "url": "https://arxiv.org/abs/2612.07540"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "ALaSkA: Adaptive Layer-Skipping Attack Defeats Machine Unlearning in Open-Weight Vision-Language Models",
+      "summary": "ALaSkA, an inference-time attack that adaptively skips LLM backbone submodules without modifying prompts, recovers unlearned harmful content and memorized secrets from open-weight Vision-Language Models at substantially higher rates than direct decoding, revealing that robustness to adversarial prompts under a fixed forward pass does not imply robustness when inference-time computation itself is an attack surface.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "arXiv:2612.06638",
+          "url": "https://arxiv.org/abs/2612.06638"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "CouncilAttack: Multi-LLM Red-Teaming with Social-Choice Aggregation Reaches 58.8% ASR on GPT-5",
+      "summary": "CouncilAttack, a closed-loop red-teaming framework in which peer attacker LLMs cross-critique and rank jailbreak proposals using Borda-rule aggregation, achieves 96–100% attack success rate across four open-weight targets and 58.8% on GPT-5 via verbatim transfer — the first attacker-side framework to aggregate proposals through an explicit social-choice rule.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "arXiv:2612.07401",
+          "url": "https://arxiv.org/abs/2612.07401"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Virginia's FAIR AI Act Would Require Disclosure and Restrict Liability Defenses for Frontier AI Developers",
+      "summary": "Virginia Senator Pekarsky filed the FAIR AI Act, which would require foundational AI model developers to disclose system details, create an enforcement fund targeting AI misuse and bias, and restrict legal defenses for developers whose systems cause harm, while the state's Joint Commission on Technology and Science separately adopted an agile governance model treating AI regulation as a continuous monitoring and updating cycle.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/virginias-fair-ai-act-and-agile-governance-model-signal-continuous-compliance-obligations"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Nvidia's 2019 Mellanox Acquisition Condition May Have Allowed DeepSeek to Circumvent Chip Export Controls",
+      "summary": "A nonpublic condition attached to Nvidia's 2019 Mellanox acquisition reportedly kept InfiniBand networking outside the reach of potential US export controls, which DeepSeek then used to compensate for bandwidth limits in export-restricted H800 chips when training its V3 frontier model — an arrangement now drawing congressional and regulatory scrutiny as a possible circumvention pathway.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "title": "AI Governance Institute coverage",
+          "url": "https://aigovernance.com/news/nvidias-mellanox-deal-let-deepseek-skirt-chip-export-controls"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Jennis v. Huang: Shareholder Derivative Suit Against Nvidia CEO Filed Over Export-Control Relationship",
+      "summary": "A stockholder filed a derivative suit against Nvidia CEO Jensen Huang and ten directors in Delaware Chancery Court, alleging breach of fiduciary duty over Huang's concealed relationship with a customer under federal export-control investigation for diverting Nvidia chips to China.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "Exhibit AI case entry",
+          "url": "https://exhibitai.info/cases/jennis-v-huang/"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Encyclopædia Britannica Files Copyright and DMCA Suit Against Anthropic",
+      "summary": "Encyclopædia Britannica filed a copyright infringement and DMCA suit against Anthropic in the District of Delaware, alleging unauthorized scraping of tens of thousands of its copyrighted articles to train Claude and power retrieval-augmented generation systems.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "title": "Exhibit AI case entry",
+          "url": "https://exhibitai.info/cases/encyclop-dia-britannica-inc-v-anthropic-pbc/"
+        }
+      ]
+    }
+  ]
+}
