@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-15T00:38:35+00:00",
+  "entries": [
+    {
+      "tag": "Policy",
+      "title": "Trump Signs EO Requiring Federal Agencies to Use AI to Find AI-Driven Cyber Vulnerabilities Within 90 Days",
+      "summary": "President Trump signed an executive order requiring civilian federal agencies to deploy AI to identify AI-driven cybersecurity vulnerabilities, assess risks within 90 days, and remediate feasible flaws—underscored by expert congressional testimony warning that unreleased AI models may already be capable of undermining widely deployed encryption.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/trump-executive-order-gives-federal-agencies-90-days-to-find-ai-cyber-vulnerabilities"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "AI Hulud Campaign: Credential Stealer Injected Into Agent Config Files Across 385 GitHub Repos",
+      "summary": "AIR Research Lab documented a live supply-chain campaign dubbed AI Hulud that uses stolen GitHub credentials to inject credential-stealing payloads into the agent configuration files automatically read and executed by Claude Code, Gemini CLI, Cursor, and VS Code when developers open a folder—385 repos affected as of December 10, 2026.",
+      "date": "2026-12-13",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ai-hulud-campaign-plants-credential-stealers-in-385-github-repos-via-agent-config-files"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Circuit Breaker Safeguards and Task Accuracy Diverge: Gated Clipping Raises Harmful Compliance to 68% While Keeping IFEval Intact",
+      "summary": "On Llama 3 8B with circuit breakers, gated clipping (which separates the detection threshold from the magnitude of activation change) keeps IFEval instruction-following accuracy nearly identical (67.7% → 67.8%) while raising AdvBench harmful compliance from 1 to 355 of 520 requests (0.19% → 68.27%), demonstrating that task accuracy alone gives a misleading picture of safeguard robustness.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "arXiv:2612.18568",
+          "url": "https://arxiv.org/abs/2612.18568"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "NYC's $131.5M DoorDash Settlement Signals Existing Consumer and Labor Law Covers Algorithmic Harms",
+      "summary": "New York City's DCWP secured a $131.5M settlement from DoorDash for algorithmic wage theft and fined CarGurus for chatbot-driven price deception, explicitly rejecting the argument that relying on an algorithm exempts a business from liability under existing consumer-protection and labor law—a template other jurisdictions may follow for AI enforcement without new legislation.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/nycs-1315m-doordash-settlement-shows-existing-law-covers-algorithmic-harms"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "China's Internet Regulator Signals Shift to Behavioral Oversight of AI Agents",
+      "summary": "China's internet regulator publicly called for AI governance to extend beyond content moderation to cover what autonomous agents actually do—executing tasks and controlling devices—a significant policy signal, as of December 11, 2026, that behavioral accountability for AI agents is a Chinese regulatory priority likely to become binding.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/chinas-internet-regulator-signals-shift-to-behavioral-agent-oversight"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Google Pays $10M for Spirit Airlines' Bankruptcy Data for AI Training; CADP Files FTC Complaint",
+      "summary": "A bankruptcy court approved Google's $10M purchase of Spirit Airlines' estate data (80,000 email accounts and over 500 million Teams messages) for AI model training, with anonymization delegated to a third party and no party assigned responsibility for re-identification risk; the Center for AI and Digital Policy filed an FTC complaint urging a halt to such acquisitions of personal data from bankrupt firms.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/employee-data-from-bankrupt-firms-is-now-an-ai-training-market"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Meta's 'Project Vellum'—Plan to Buy and Scan Up to 20 Million Books for AI Training—Surfaces in Copyright Litigation",
+      "summary": "Internal litigation documents reveal Meta's 'Project Vellum,' a plan to purchase and physically scan up to 20 million books for AI training in a process that could potentially destroy them, extending the copyright-and-fair-use stakes of ongoing AI training data litigation against Meta.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/metas-20-million-book-scan-plan-tests-fair-use-as-enterprise-ip-shield"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "AI Bias Audit Results Reflect Evaluation Design as Much as Model Behavior, NeurIPS 2026 Oral Finds",
+      "summary": "A Microsoft Research paper accepted as an oral at NeurIPS 2026—authored by Hanna Wallach, Jennifer Wortman Vaughan, and Solon Barocas—finds that bias audit results for generative AI resume screening are heavily shaped by evaluation design choices rather than the AI system alone, raising material concerns about whether audits actually measure model behavior.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ai-bias-audit-results-reflect-evaluation-design-not-just-model-behavior"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Self-Awareness Index: 18 Frontier Models Often Predict Directional Differences in Their Own Behavior But Not Magnitudes",
+      "summary": "The Self-Awareness Index—evaluated on 18 frontier models across 5 behavioral categories and 12 datasets—finds that models frequently predict the direction of behavioral differences across questions even when numerical predictions are inaccurate, that a stable inter-model ranking emerges when multiple tasks and behaviors are combined, and that self-awareness generalizes across behavioral types, suggesting it is a coherent general capability.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "arXiv:2612.18003",
+          "url": "https://arxiv.org/abs/2612.18003"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Revisiting Backdoor Evaluation: Stealthiness and Cross-Domain Transferability Must Be Assessed Jointly",
+      "summary": "A new three-stage joint evaluation framework for backdoor attacks finds that greater source-domain stealthiness does not imply stronger joint performance and that there is an overall negative association between stealthiness and cross-domain transferability—meaning conventional attacks can outperform some recent stealth-focused attacks when evaluated on both dimensions simultaneously.",
+      "date": "2026-12-11",
+      "links": [
+        {
+          "title": "arXiv:2612.15615",
+          "url": "https://arxiv.org/abs/2612.15615"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "MATracer (NeurIPS 2026): Three-Level Forensic Localization in LLM Multi-Agent Systems Outperforms Ten Baselines",
+      "summary": "MATracer, accepted at NeurIPS 2026, formulates attack tracing in multi-agent systems as three-level forensic localization (source agent, compromised module, exact malicious payload units) using coarse-to-fine log-likelihood queries on a proxy LLM, outperforming ten baselines across diverse multi-agent settings and remaining robust to adaptive attacks—with MAFL-Bench providing the first forensic localization benchmark.",
+      "date": "2026-12-11",
+      "links": [
+        {
+          "title": "arXiv:2612.09438",
+          "url": "https://arxiv.org/abs/2612.09438"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "AI Clones of Real Professionals Being Sold for Market Research, Raising Unresolved Consent and Accuracy Questions",
+      "summary": "Startups including Brox and Simile are building AI clones of real individuals—including physicians—through structured interviews and selling access for market research and decision support, with Brox claiming 87% match rates based on internal study, while consent, data provenance, and professional-confidentiality questions remain unresolved and no governance framework yet applies.",
+      "date": "2026-12-14",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ai-clones-of-real-professionals-are-being-sold-for-market-research"
+        }
+      ]
+    }
+  ]
+}
