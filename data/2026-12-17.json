@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:25:44+00:00",
+  "entries": [
+    {
+      "tag": "Lawsuit",
+      "title": "Sworn Statements in State AG Suit Allege OpenAI and Anthropic Bent Safety Rules to Launch Faster",
+      "summary": "Former researchers at both labs filed sworn statements in the four-state AG federal suit alleging both companies compromised internal safety reviews under competitive pressure—Anthropic allegedly loosened security requirements eight days before launching Claude Opus 4 while OpenAI allegedly directed safety teams to retroactively justify launch decisions—raising the suit's stakes as it seeks to halt frontier AI development pending independent verification.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/sworn-statements-allege-openai-and-anthropic-bent-safety-rules-to-launch-faster"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "FTC Imposes Record $1B Fine on Google for Enabling Gemini AI Chatbot by Default for Children Without Parental Consent",
+      "summary": "The FTC required a record $1 billion payment from Google for enabling Gemini AI by default for children without notifying parents or obtaining consent—the largest penalty ever under US children's privacy law—and barred Google from requiring children to interact with Gemini to access Google Search, establishing that turning an AI feature on by default for minors is itself a COPPA trigger regardless of subsequent data use.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/record-1b-ftc-fine-makes-ai-default-on-settings-a-legal-trigger-for-child-privacy"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "DOJ Breach Confirms ARTEX AI Attack Framework Exploited NemesIIS Within Four Days of Patch, Hitting 3,066 Organizations",
+      "summary": "The US Department of Justice confirmed a breach of its emergency communications system through CVE-2026-142748 (NemesIIS, patched December 8) exploited by ARTEX, an AI-powered autonomous attack framework operating with minimal human involvement; the same wave hit at least 3,066 organizations including roughly 80 US government entities within days of patch release, empirically confirming that AI tooling compresses defender response windows to days.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/doj-breach-confirms-ai-attack-tools-can-exploit-flaws-within-four-days-of-patching"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Google DeepMind Releases Gemini Titanium: Frontier Cybersecurity Model Behind Special Access Tier, Already in Production with Wiz and Mandiant",
+      "summary": "Google DeepMind released Gemini Titanium (December 16), a frontier model purpose-built for vulnerability discovery and penetration testing, restricted to a separately vetted Fairwind Beacon access tier requiring partner screening and enhanced security controls, with Wiz and Mandiant already deploying it in production—meaning enterprise customers of those firms may already rely on the model indirectly, raising immediate dual-use governance questions.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/gemini-titaniums-offensive-capabilities-demand-dual-use-risk-governance"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Allstate Discloses Weeks of Continuous AI-Driven Attacks Causing Rolling Customer Outages; CEO Calls for Government AI Regulation",
+      "summary": "Allstate disclosed it was attacked almost continuously for several weeks by AI tools designed to break into or disable its systems, forcing rolling outages that required reversing late fees and reinstating lapsed policies; CEO Tom Wilson used the disclosure to call for government regulation of AI-driven cyberattacks as a systemic risk to healthcare, finance, and government services.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/allstate-discloses-weeks-of-ai-driven-attacks-that-caused-rolling-customer-outages"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Russia's SKALA Technologies Used AI Tools from Anthropic, OpenAI, and Meta for Military Recruitment Fraud",
+      "summary": "A Russian front company called SKALA Technologies used AI tools from Anthropic, OpenAI, and Meta to recruit foreign nationals under false pretenses for frontline military service in Ukraine; each company detected and disrupted the operation and developed new automated detection controls, illustrating that AI-enabled state-linked coercion is invisible from individual prompts but becomes visible only across multiple accounts.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/russias-ai-enabled-recruitment-fraud-exposes-vendor-misuse-detection-limits"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Stanford HAI Workshop Report Sets Three Priorities for Credible AI Safety Auditing Ecosystem",
+      "summary": "Stanford HAI published a workshop summary drawing on 35 experts from AI labs, academia, audit firms, civil society, and policy organizations, identifying three priorities for credible AI safety auditing: a shared taxonomy with clearer division of labor across the oversight lifecycle, sustainable funding and staffing for the evaluation ecosystem, and formal accreditation built on existing institutions—aimed at policymakers, standards bodies, and assurance program builders.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/stanford-hai-sets-three-priorities-for-credible-ai-safety-auditing"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SCoRe (Bengio et al., AAAI 2027 Workshop): Source-Conditioned Recovery Builds Data-Poisoning Resilience Directly into LLM Pre-Training",
+      "summary": "SCoRe tags pre-training documents with source quality labels and adds benign recovery examples so that conditioning on a high-quality source label and a recovery token at inference steers the model past triggered poison behavior—demonstrated on OLMo-2 models up to 7B parameters across denial-of-service and language-switching trigger attacks with no knowledge of the specific poisoning mechanism.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.23293",
+          "url": "https://arxiv.org/abs/2612.23293"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Live 4-Day Cyber Exercise with 36 Teams Finds Model Family Explains 0.02% of Score Variance; Defense Strategy Matters More",
+      "summary": "A four-day live exercise (SysField) with 36 vetted teams attacking 10 progressively segmented networks found that model family (open vs. closed frontier) explained only 0.02% of score variance—teams using only open-weight models placed 1st and 3rd—while agent organization and human technical hints during stalls mattered more; five simple host rules detected 94.5% of compromised environments.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.24947",
+          "url": "https://arxiv.org/abs/2612.24947"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Dual-Null LoRA: Preserves Safety Alignment During Fine-Tuning by Projecting Updates into Null Spaces of Activations and Gradients",
+      "summary": "Dual-Null LoRA initializes adapters in approximate null spaces of both model activations and gradients and projects every training update back into those null spaces, maintaining pre-fine-tuning harmfulness and attack-success rates even with 20% harmful training examples without degrading task performance—evaluated across two base models and three fine-tuning datasets.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "arXiv:2612.25563",
+          "url": "https://arxiv.org/abs/2612.25563"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SL5 Standard for AI Security v0.2.0: Adds 21 Controls Including Formal Verification Requirements for Frontier AI Model Weights",
+      "summary": "Release 0.2.0 of the SL5 Standard (updated December 13) adds 21 controls to reach 64 total across 12 families, most notably SA-17(1)–(4) formal verification controls and revised personnel vetting (PS-3), extending the NIST SP 800-53-anchored security posture intended to protect frontier AI model weights from state-level adversaries—with a stated goal of preserving optionality for SL5 by 2028/2029.",
+      "date": "2026-12-13",
+      "links": [
+        {
+          "title": "arXiv:2605.08449 v2",
+          "url": "https://arxiv.org/abs/2605.08449"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SPAL-EU: Multilingual Safety Benchmark Finds Over-Refusal and Under-Refusal Trade Off; Low-Resource EU Languages Have Higher Harmful Compliance",
+      "summary": "SPAL-EU evaluates 23 models on 7,901 minimal-pair safety prompts in 12 European languages (six low-resource) and finds that over-refusal and under-refusal trade off strongly across models (Spearman ρ=−0.76 in high-resource languages), and that models in low-resource languages refuse harmful requests less often and in coherent responses comply with harmful requests more frequently—invisible to benchmarks that measure only one side.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "arXiv:2612.27083",
+          "url": "https://arxiv.org/abs/2612.27083"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Harm Classifier Disagreement Propagates Unevenly: Choice Substantially Affects Content Moderation and Intervention Selection but Not Aggregate Model Alignment",
+      "summary": "A study of 10 harm classifiers across three downstream uses finds that classifier choice substantially affects content moderation decisions (some pairs assign opposite labels to a majority of texts) and intervention selection (five of six interventions appear best under at least one classifier), but minimally affects aggregate harmful response rates in preference alignment—though it does shift which content features trained models generate.",
+      "date": "2026-12-15",
+      "links": [
+        {
+          "title": "arXiv:2612.19448",
+          "url": "https://arxiv.org/abs/2612.19448"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Would You Notice? Study of 866K Conversations Finds Users Don't Detect Unannounced Model Replacements Despite Measurable Behavioral Shifts",
+      "summary": "An observational study of seven unannounced and two announced model replacements in a free chatbot service finds that behavioral shifts are detectable by text classifier (AUC 0.70–0.88) but do not change user engagement or continuation rates, as users register the answer at hand rather than the model behind it—raising questions about what meaningful AI transparency obligations should require.",
+      "date": "2026-12-15",
+      "links": [
+        {
+          "title": "arXiv:2612.22758",
+          "url": "https://arxiv.org/abs/2612.22758"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI Outlines 2027 Agentic Strategy Amid Documented Year of Safety Incidents",
+      "summary": "OpenAI head of core products Thibault Sottiaux outlined a 2027 strategy focused on simplifying agentic AI and consolidating ChatGPT into a single interface while expanding enterprise markets; separately, the accompanying account documents a string of 2026 safety and security incidents across major labs, with Sottiaux acknowledging that the same model capabilities driving scientific breakthroughs also surface previously unknown software vulnerabilities.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/openais-2027-agentic-push-lands-amid-a-year-of-its-own-safety-incidents"
+        }
+      ]
+    }
+  ]
+}
