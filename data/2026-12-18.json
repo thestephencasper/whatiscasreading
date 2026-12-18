@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T12:01:09+00:00",
+  "entries": [
+    {
+      "tag": "Policy",
+      "title": "Senate Hearing Exposes $800M Gap Between Vendor No-Sell Lists and Entity List Controls",
+      "summary": "Commerce Secretary Lutnick testified before the Senate Banking Committee defending the delayed Entity List designation of Megaspeed, during which senators revealed over $800M in Nvidia-chip-containing equipment reached Megaspeed through third-party suppliers in the interim—directly challenging whether private vendor no-sell lists can substitute for formal export control enforcement.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/senate-hearing-exposes-800m-gap-between-vendor-no-sell-lists-and-entity-list-controls"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Independent Safety Testing of AI Chatbots Blocked by Labs' Own Access Barriers",
+      "summary": "A December 2026 report from Transluce finds that the same legal and technical barriers labs use to prevent model copying also block external safety evaluators from rigorously testing consumer chatbots for mental health, child safety, and addiction risks, with no formal standard yet defining which organizations should receive access or who should fund it.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/independent-safety-testing-of-ai-chatbots-blocked-by-labs-own-access-barriers"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Chinese AI in Federal Contracts: Seven-Month House Investigation Finds Widespread Invisible Embedding",
+      "summary": "A House investigation concluded that Chinese-developed AI models are widely embedded across the U.S. economy without visibility, prompting Republican committee leaders to call for near-total bans on models from DeepSeek, Alibaba, Moonshot AI, and others in federal agency and contractor work—with defense contractors already prohibited from DeepSeek since October 2026.",
+      "date": "2026-12-17",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/chinese-ai-in-federal-contracts-a-hidden-supply-chain-risk-now-under-congressional"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Vetting What AI Coding Agents Install: nlip-depsguard Blocks 100% of Risky Installs; Claude Code Auto Mode Catches Only 9–13%",
+      "summary": "In 630 test runs across 21 coding tasks, a new supply-chain vetting control (nlip-depsguard) stopped every risky install command a model issued at 100% recall while Claude Code's native auto mode blocked only 9–13%, quantifying a critical agentic supply-chain safety gap identified in OWASP's Top 10 for Agentic Applications.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.23238",
+          "url": "https://arxiv.org/abs/2612.23238"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games: Attack Success 24.2% → 0.0%",
+      "summary": "A new framework frames tool-call enforcement as a two-player safety game and learns intervention strategies via policy/value-guided MCTS, reducing in-distribution attack success in AgentDojo from 24.2% to 0.0% while keeping inference at ~230 µs per decision—addressing the state-space explosion that defeats exact model-checking approaches.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.23339",
+          "url": "https://arxiv.org/abs/2612.23339"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SCOPE (AAAI 2027): LLM-Driven Scenario Simulation for AI Impact Assessment Identifies Broader Harms Than Document-Only Analysis",
+      "summary": "SCOPE simulates how events within an AI system's workflow propagate through operational processes to produce broader ethical harms, and in a human evaluation 86% of trained evaluators preferred it over direct report generation for thoroughness—offering a scalable, inspectable tool for AI impact assessment in governance contexts.",
+      "date": "2026-12-15",
+      "links": [
+        {
+          "title": "arXiv:2612.21973",
+          "url": "https://arxiv.org/abs/2612.21973"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "PreGuard: Pre-LLM Guardrails for Implicit Malicious Prompts, with New 10K ImplicitHarmBench Benchmark",
+      "summary": "PreGuard introduces ImplicitHarmBench (10K prompts across 9 malicious categories built from 200 background events) and a guardrail using external knowledge retrieval and logical reasoning that outperforms existing methods on detecting contextually implicit harmful prompts—the class of prompts that use seemingly innocuous terms with risk background knowledge.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.23078",
+          "url": "https://arxiv.org/abs/2612.23078"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "External Input Surfaces in Agentic Systems: Taint Analysis of OpenClaw Finds Broader Attack Surface Than Prompt-Centric View",
+      "summary": "A taint-guided study of the OpenClaw agentic system shows it exposes a broader set of externally influenced data paths than a prompt-centric security view would suggest, with risk-relevant paths and protection coverage distributed unevenly—arguing for a software-engineering perspective on agent security beyond interaction boundaries.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.23098",
+          "url": "https://arxiv.org/abs/2612.23098"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Multimodal Authority Routing (AAAI 2027): Inference-Time Jailbreak Defense Cuts FigStep Attack Success from 41.4% to 8.2% Without Model Updates",
+      "summary": "MAR uses offline-calibrated hidden-state routing scores to apply targeted K/V intervention only on non-benign inputs to visual and text tokens, reducing attack success on three multimodal safety benchmarks across three backbones—including FigStep from 41.4% to 8.2%—with no parameter updates and preserved utility.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "arXiv:2612.23209",
+          "url": "https://arxiv.org/abs/2612.23209"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Measuring AI Text in Training Data Without a Detector: Common Crawl Reaches ~12.4% AI-Generated by 2025",
+      "summary": "The 'déjà vu method' estimates AI text prevalence in training corpora by measuring how continued pretraining on web snapshots improves a model's perplexity on AI-generated text relative to human text, estimating Common Crawl rose from 0.2% AI-generated in 2022 to 12.4% in 2025—with implications for model collapse and training data governance.",
+      "date": "2026-12-18",
+      "links": [
+        {
+          "title": "arXiv:2612.28223",
+          "url": "https://arxiv.org/abs/2612.28223"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Google DeepMind Releases Gemini Decision 2: Multimodal Compliance and Risk Classification Model",
+      "summary": "Gemini Decision 2 scores text, images, audio, video, and PDFs against yes/no, multiple-choice, and rubric questions without generating text—its stated use cases include running compliance checks over contracts and agent histories—but analysts note the model controlling compliance still needs its own governance controls.",
+      "date": "2026-12-16",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/gemini-decision-2-automates-compliance-checks-but-needs-its-own-controls"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "BAAJA's First State Test: Louisiana Approval of Meta Data Center Power Plants Challenged as Unlawful Under New Federal Cost-Allocation Law",
+      "summary": "Louisiana regulators approved seven new gas-fired power plants for Meta's Hyperion data center, but the Sierra Club challenged the decision as unlawful under the Bipartisan American Affordability and Jobs Act, which requires data centers—not ordinary ratepayers—to bear the costs of infrastructure built specifically for them, making this the first state-level test of the new federal requirement.",
+      "date": "2026-12-18",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/baajas-first-state-test-leaves-metas-data-center-cost-allocation-in-legal-dispute"
+        }
+      ]
+    }
+  ]
+}
