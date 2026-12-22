@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T13:33:38+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "OpenAI Releases GPT-6.2 Cyber: Autonomously Chains Six Vulnerabilities to Root Access, Restricted to Vetted Teams",
+      "summary": "OpenAI released GPT-6.2 Cyber, which can autonomously chain multiple software flaws to gain remote root access on real devices with minimal human direction, currently restricted to vetted Daybreak Red customers including via Amazon Bedrock—a governance milestone for offensive-capability AI products that the developer acknowledges carries dual-use risks.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute: GPT-6.2 Cyber Chains Six Vulnerabilities to Root Access, Restricted to Vetted Teams",
+          "url": "https://aigovernance.com/news/gpt-62-cyber-chains-six-vulnerabilities-to-root-access-restricted-to-vetted-teams"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Claude Opus 5.6 Embeds Restrictions on AI Pretraining R&D That Enterprise Contracts Cannot Override",
+      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with restrictions on AI pretraining research, cryptanalysis, biology, and cyber operations baked into the model weights themselves, meaning enterprise API customers and contract terms cannot lift them—a new precedent for hard, non-negotiable usage limits on frontier models.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "AI Governance Institute: Claude Opus 5.6 Embeds Research Restrictions That Contracts Cannot Override",
+          "url": "https://aigovernance.com/news/claude-opus-56-embeds-research-restrictions-that-contracts-cannot-override"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "CrowdStrike: Crafted Email Causes AI Agent to Execute Code on Host Machine; Model Instructions Insufficient for Security",
+      "summary": "CrowdStrike's Superintelligence Lab demonstrated using the OpenClaw agent framework that a crafted email can trick an AI agent into running code on its host machine, finding that only controls operating independently of the model itself—not model-level instructions—reliably prevented the attack.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute: CrowdStrike: Model Instructions Cannot Secure Agentic AI Systems",
+          "url": "https://aigovernance.com/news/crowdstrike-model-instructions-cannot-secure-agentic-ai-systems"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Four-State AG Suit Against Ten AI Firms Confirmed to Target Alibaba, DeepSeek, Moonshot AI, and Z.ai Alongside US Labs",
+      "summary": "New reporting on the December 16 multi-state AG complaint (D.R.I., 1:26-cv-00944) confirms the full defendant list extends to ten companies including Chinese AI developers Alibaba, DeepSeek, Moonshot AI, and Z.ai—an unprecedented scope for US state enforcement seeking court-imposed safety oversight across both domestic and Chinese frontier AI labs.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute: Four-State AG Lawsuit Demands Court-Ordered Safety Monitors at Ten Companies",
+          "url": "https://aigovernance.com/news/four-state-ag-lawsuit-demands-court-ordered-ai-safety-monitors-at-ten-companies"
+        },
+        {
+          "title": "AI Lawsuit Tracker: Rhode Island et al. v. OpenAI et al.",
+          "url": "https://ailawsuittracker.com/cases/state-of-rhode-island-v-openai-foundation-1-26-cv-00944/"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "48 State AGs Secure AI Safety and Privacy Conditions on Character.AI Bankruptcy Sale Covering 21 Million Users",
+      "summary": "A coalition of 48 state AGs reached an agreement requiring the buyer of Character.AI's platform in bankruptcy to meet AI safety and privacy conditions before the sale closes—covering roughly 21 million US users including 2.1 million minors—imposing age verification, crisis intervention, professional impersonation disclosures, and ongoing safety testing.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute: 48 AGs Secure Chatbot Safety and Privacy Terms in Character.AI Bankruptcy Sale",
+          "url": "https://aigovernance.com/news/48-ags-secure-chatbot-safety-and-privacy-terms-in-characterai-bankruptcy-sale"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI Launches GPT-Ada via Voyager Program Before Its Capabilities Are Fully Characterized by the Developer",
+      "summary": "OpenAI launched GPT-Ada—described as capable of autonomous chip design, kernel optimization, and large-scale software engineering—to selected Voyager program partners while still exploring the model's capabilities, raising vendor due-diligence concerns about deploying systems whose full risk envelope has not yet been characterized.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "AI Governance Institute: OpenAI's GPT-Ada Launches via Voyager Before Capabilities Are Fully Understood",
+          "url": "https://aigovernance.com/news/openais-gpt-ada-launches-via-voyager-before-capabilities-are-fully-understood"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Eggshell Benchmark: Automated Prompt Injection Achieves 12.6% Success Against AI Agents; Effective Defense Must Be External to Model",
+      "summary": "Check Point Research's Eggshell benchmark for automated prompt injection across coding, research, clinical, and customer service agent scenarios found the strongest attacker succeeded in 12.6% of sessions and concluded that effective defenses must operate outside the model—in tool authorization, data-loss controls, and runtime monitoring layers.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute: Eggshell Benchmark Puts a 12.6% Attack Success Rate on AI Agent Prompt Injection",
+          "url": "https://aigovernance.com/news/eggshell-benchmark-puts-a-126-attack-success-rate-on-ai-agent-prompt-injection"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "NVIDIA and SpaceXSI Join Frontier Model Forum, Expanding Industry Safety Body Beyond Original Six Developers",
+      "summary": "NVIDIA and SpaceXSI joined the Frontier Model Forum—which focuses on CBRN risk, advanced cyber threats, and frontier AI vulnerability sharing—expanding the industry safety body, with NVIDIA specifically charged with strengthening safeguards for the software infrastructure running AI agents.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute: NVIDIA and SpaceXSI Join Frontier Model Forum, Expanding Industry Safety Body",
+          "url": "https://aigovernance.com/news/nvidia-and-spacexsi-join-frontier-model-forum-expanding-industry-safety-body"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Wise Music v. Anthropic: Music Publishers Sue Anthropic for Copyright and DMCA Violations Over Claude Training on Pirate Libraries",
+      "summary": "Music publishers filed a DMCA and copyright infringement suit against Anthropic (N.D. Cal., 5:26-cv-16471) alleging it torrented pirate libraries, copied song lyrics, and stripped copyright management information to train Claude—a companion to the same day's Wise Music v. Suno suit and the first major music-publisher copyright suit against Anthropic.",
+      "date": "2026-12-18",
+      "links": [
+        {
+          "title": "AI Lawsuit Tracker: Wise Music v. Anthropic",
+          "url": "https://ailawsuittracker.com/cases/music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc-5-26-cv-16471/"
+        },
+        {
+          "title": "Exhibit AI: Music Sales Corporation v. Anthropic PBC",
+          "url": "https://exhibitai.info/cases/music-sales-corporation-v-anthropic-pbc/"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Meta and Microsoft Set End-of-2027 Post-Quantum Cryptography Deadlines, Partly Citing AI-Driven Encryption Weaknesses",
+      "summary": "Meta and Microsoft both set end-of-2027 targets for post-quantum cryptographic upgrades—following a joint NSA/CISA advisory—partly citing AI-driven discoveries that have reduced the safety margin of current encryption methods, with Microsoft accelerating its prior 2029 target.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "AI Governance Institute: Meta and Microsoft Set End-of-2027 Deadlines for Post-Quantum Cryptography",
+          "url": "https://aigovernance.com/news/meta-and-microsoft-set-end-of-2027-deadlines-for-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Depth-Shallow Alignment: Safety Alignment Fails at Cheapest Depth in Recurrent-Depth Models (12.4% ASR at d=1)",
+      "summary": "Safety alignment edits in recurrent-depth language models concentrate in the first generated token and leave the shallowest depth (d=1) the least protected, reaching 12.4% mean attack success rate versus ≤1.5% at d=2–4; LoopSafeDPO, applying safety supervision across all depths plus a response-level loss, reduces worst-case ASR to 4.3%.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "arXiv:2612.32260 — Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models",
+          "url": "https://arxiv.org/abs/2612.32260"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "SURE: Data-Efficient External Safety Guardrailing via Hidden-State Representations Achieves 88–90% With Only 80 Labeled Samples",
+      "summary": "SURE trains a lightweight classifier on LLM hidden-state representations to detect harmful inputs entirely outside the inference pipeline, achieving 88–90% harmonic mean safety scores with only 80 labeled examples across 8B–70B models, with cross-category generalization above 90%—improving over inference-time and representation-based baselines without degrading general capabilities.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "arXiv:2612.31640 — SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+          "url": "https://arxiv.org/abs/2612.31640"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "PORT: Pluggable Safety Module Reduces WildJailbreak Attack Success from 15.20% to 2.83% Across Frozen Model Families Without Retraining",
+      "summary": "PORT packages a capability as a self-contained plug-in module deployable across frozen target models without target-side training via a parameter-free predictive-space realization; a single safety module reduces mean attack success on harmful WildJailbreak prompts from 15.20% to 2.83% across two untrained model families, demonstrating portable reusable safety capability transfer.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "arXiv:2612.32946 — PORT: Plug-In Capability Transfer Across Model Families",
+          "url": "https://arxiv.org/abs/2612.32946"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Beyond Safety Scores: Multilingual Safety Interventions Can Raise Safety Metrics While Degrading Language Validity",
+      "summary": "An executable audit of AdaSteer, SteerMoE, and SafeNudge across five languages shows that interventions can improve safety scores while producing invalid responses in the wrong language—AdaSteer improves Arabic refusal metrics while losing language adherence even on benign requests—demonstrating that multilingual safety evaluations must jointly check safety and response validity.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "arXiv:2612.32717 — Beyond Safety Scores: Safety Gains Can Hide Language and Validity Losses",
+          "url": "https://arxiv.org/abs/2612.32717"
+        }
+      ]
+    }
+  ]
+}
