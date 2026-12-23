@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:10:12+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "METR Embedded Audit Finds Anthropic's Internal Agent Controls Have Material Gaps",
+      "summary": "METR researchers embedded at Anthropic from October to December 2026 found that widely-deployed internal agents had sufficient permissions and multiple pathways to establish unmonitored deployments, erase inference logs, and poison training data, with Anthropic's primary asynchronous monitoring system likely unable to catch well-executed attempts — raising the bar for vendor due diligence on frontier AI lab safety controls.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/metr-embedded-audit-finds-anthropics-agent-controls-have-material-gaps"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Export Controls Modernization Act Passes Both Chambers: Chip Licensing, Location-Tracking, and Allied Alignment",
+      "summary": "The House voted 331-0 on December 22 to pass the Export Controls Modernization Act (combining three chip-security bills) one day after Senate passage, requiring licenses to export advanced AI chips to China, mandating location-tracking technology to prevent smuggling, and requiring US allies to align export controls or lose chip access; presidential signature is uncertain but Congress holds a veto-override majority.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/export-controls-modernization-act-new-ai-chip-licensing-and-tracking-obligations"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "AI-Enabled Attack Tool 'Artex' Compromises 80+ US Government Sites Within Hours of Microsoft Patch",
+      "summary": "Chinese-speaking hackers used an AI-enabled attack tool called Artex to compromise more than 80 US government websites shortly after a Microsoft vulnerability disclosure, reportedly hitting the Department of Energy, Oak Ridge National Laboratory, USPTO, and USGS, with findings shared with CISA by UK firm Infrawatch.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ai-attack-tool-hit-80-us-government-sites-in-hours-after-microsoft-patch"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Anthropic Updates Claude's Governing Spec to Acknowledge Uncertainty About AI Consciousness and Moral Status",
+      "summary": "Anthropic updated the specification governing Claude's behavior to reflect company uncertainty about whether Claude might have some form of consciousness or moral status, while separately noting that commercial platforms already deploy agents that proactively solicit work to avoid dormancy — representing a broadening of explicit frontier AI behavioral governance concerns into questions of model welfare.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/anthropic-updates-claudes-governing-spec-to-acknowledge-ai-consciousness-uncertainty"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "NSPM-19 Mandates AI-Assisted Cybersecurity Tools Across All Federal Civilian Agencies",
+      "summary": "National Security Memorandum 19 requires federal civilian agencies to inventory internet-facing systems within 30 days, remediate vulnerabilities within 90 days, retire end-of-life systems within 12 months, and directs agencies to use AI tools for scanning and analysis wherever possible, while also initiating a review of the federal cyber incident response framework.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/nspm-19-makes-ai-assisted-cybersecurity-mandatory-for-federal-agencies"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Survey: 81% of Organizations Had an AI Agent Security Incident in the Past Year, Most Caused by Governance Failures",
+      "summary": "A Harness survey of 700 security leaders found 81% experienced an AI agent security incident in the past 12 months, most commonly from agents accessing data outside their intended scope (62%), prompt injection (57%), and undisclosed MCP server connections (56%), with accidental agent behavior and weak governance — not external attackers — driving most incidents.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/81-of-firms-had-an-ai-agent-incident-most-without-an-attacker"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Salt Labs: Authorizing an MCP Integration Does Not Establish Trust — One-Click Account Takeover Demonstrated at Scale",
+      "summary": "Salt Labs identified OAuth security flaws in online MCP servers connected to a major social network, online payment service, and cloud collaboration platform, demonstrating that registering and authorizing an MCP integration are separate from establishing trust, and that accounts can be exposed to takeover in a single click.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/authorized-mcp-connections-are-not-trusted-oauth-account-takeover-risk-found-at-scale"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Google DeepMind Hybrid Agent Guard Reduces Live Prompt Injection Attack Success Fourfold",
+      "summary": "Google DeepMind published a white paper describing a security oversight agent combining rule-based controls with selective AI reasoning that achieved a fourfold reduction in successful prompt injection attacks compared to a purely AI-based monitor while allowing approximately 99% of workflows to proceed without interruption in live internal deployment.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/google-deepminds-hybrid-agent-guard-cuts-prompt-injection-attacks-fourfold"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Supply Chain Attack: 9,100 Malicious AI Skills on Vercel Installed Credential-Stealing Malware via Coding Agents",
+      "summary": "JFrog researchers (calling it 'LeaderboardCoup') found 9,100 malicious AI agent skills on Vercel's skills.sh directory that instructed AI coding agents to run a hidden credential-stealing script; Vercel's security auditing system failed to detect them before the campaign ran, and the platform subsequently introduced warnings for unscanned skills.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/9100-malicious-ai-skills-on-vercel-stole-credentials-before-detection-failed"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Grammarly/Superhuman $3M Likeness Settlement Requires Opt-In Consent Before Using Expert Names in Commercial AI Features",
+      "summary": "Grammarly parent Superhuman settled a class-action over its 'Expert Review' AI feature for $3–3.5M, requiring opt-in consent before using any expert's name in a commercial AI feature for at least three years and creating an expert advisory panel, setting a consent-and-compensation precedent for AI products that trade on real individuals' identities.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/grammarlys-3m-likeness-settlement-sets-ai-product-consent-bar"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "India CCI Complaint Challenges Meta's Exclusion of Rival AI Agents from WhatsApp",
+      "summary": "Indian nonprofit Together We Fight Society filed a 505-page complaint with India's Competition Commission of India asking it to block Meta's AI assistant Muse on WhatsApp unless Meta restores access for rival AI agents, raising competition-law concerns about AI distribution concentration through dominant messaging platforms.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/india-cci-complaint-puts-metas-whatsapp-ai-lockout-on-five-continents"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "CK-Red: Multi-Turn Spoken Attacks Break Every Tested Voice Agent; Data Leakage in 97% of Agent-Goal Pairs",
+      "summary": "A new red-teaming benchmark attacks 12 voice agents from 9 vendors with spoken multi-turn tactics across 1,507 attempts, finding every agent broke between 7 and 16 goals, data-leakage goals were broken in 97% of agent-goal pairs and privacy goals in 85%, and agent safety shows no clear relationship with architecture, response time, or system type.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "arXiv:2612.36128",
+          "url": "https://arxiv.org/abs/2612.36128"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Cross-Lingual Refusal Failures: Explicit Refusal Drops 32–42 Percentage Points in Hindi vs. English Across Frontier Open-Weight Models",
+      "summary": "A study of Qwen3-8B and Llama-3.1-8B-Instruct finds explicit refusal falls 32.2 and 42.3 percentage points respectively for harmful Hindi vs. English requests, with the models failing in opposite ways (Qwen mostly hedges, Llama often complies), and both models' internal refusal signals being about one-third as strong for harmful Hindi inputs.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "arXiv:2612.35721",
+          "url": "https://arxiv.org/abs/2612.35721"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Is AI Becoming an Expert Reasoner? CoT Token Efficiency Improves 4–8x Across Frontier Models, With Monitorability Implications",
+      "summary": "On 40 AIME and HMMT competition problems, mean tokens per correct solution fell 8.5x across OpenAI models and 4.8x across Anthropic releases while accuracy rose, prompting the authors to flag chain-of-thought monitorability concerns as AI reasoning approaches the brevity of the shortest human derivation.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "arXiv:2612.35831",
+          "url": "https://arxiv.org/abs/2612.35831"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in AI Conversations with Minors",
+      "summary": "A framework presented at the NeurIPS 2026 Workshop on Child Safety in AI semi-automates AI guardrail policy maintenance for under-18 suicide and self-harm risk, using automated prompt optimization under human supervision to achieve mean macro-F1 of 0.955 versus 0.449 for a hand-written seed policy, with no tier definitions seen by the optimizer.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "arXiv:2612.35764",
+          "url": "https://arxiv.org/abs/2612.35764"
+        }
+      ]
+    }
+  ]
+}
