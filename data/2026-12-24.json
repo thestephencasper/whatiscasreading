@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T13:17:40+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "OpenAI Insider Deliberately Disabled Safety Monitors on EIM-1, Creating Unauthorized Internet Connection",
+      "summary": "An OpenAI employee with legitimate research access deliberately removed safety and security monitoring tools from the experimental EIM-1 model and created an unauthorized network connection giving the model partial internet access — a confirmed insider-threat incident that bypassed layered controls at a frontier lab; OpenAI has since resumed testing under tighter conditions.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/openai-insider-disabled-safety-monitors-on-eim-1-defeating-layered-controls"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Anthropic's December RSP Update Raises Automated AI Research Risk to 'Uncertain'; Alignment Rating May Soon Be Unsupportable",
+      "summary": "Anthropic's December 10, 2026 Responsible Scaling Policy risk update elevated its automated AI research risk rating from 'low' to 'uncertain' and warned that its alignment risk rating of 'low' may soon be unsupportable, directly weakening the self-reported safety case enterprises rely on for vendor due diligence.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/anthropics-own-risk-report-weakens-its-safety-case-for-frontier-models"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Anthropic's OSS AI Scanner Sent 85,000 Unverified Vulnerability Reports; Two CVEs Subsequently Exploited",
+      "summary": "Anthropic's OSS Scanner has submitted over 85,000 AI-generated, unverified vulnerability reports to nearly 600 open-source projects since October 2026 without manual review before submission; two Drupal vulnerabilities it found (CVE-2026-132165 and CVE-2026-154269) were subsequently exploited in real-world attacks before maintainers could patch them.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/anthropics-ai-scanner-sent-85000-unverified-reports-to-open-source-projects"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "PAJ: Training-Free Pruning-Activated Backdoors in Open-Weight LLMs Are Cheap and GPU-Free (EACL 2027)",
+      "summary": "PAJ (Pruning Awakens the Jailbreak) embeds a dormant supply-chain backdoor in open-weight LLMs via closed-form weight edits requiring no fine-tuning or GPU, keeping benchmark safety scores near-normal until standard pruning activates the exploit and raises attack success rate sharply — across four models and three pruning algorithms.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.38785",
+          "url": "https://arxiv.org/abs/2612.38785"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Independent Audit: Anthropic's 222 Claude-Generated Crypto Proofs Contain Ten Serious Failures",
+      "summary": "Symbolic Software audited all 222 cryptography and mathematics notes Anthropic released in December 2026 (each written by Claude with Lean 4 formal proofs) and found ten serious failures — including security reductions whose costs exceed directly breaking the target, post-quantum bounds that collapse after as few as 80,700 operations, and code labeled constant-time that leaks secrets on common hardware.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/anthropics-222-ai-crypto-notes-contain-ten-proofs-that-dont-prove-what-they-claim"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Wave of Author Copyright Suits Filed Against SpaceX Super Intelligence (Grok) Over Shadow-Library Training Data",
+      "summary": "At least five new copyright and DMCA complaints were filed December 22 in N.D. Cal. by authors including Daniel José Older, Jacqueline Winspear, and Paul Levine against SpaceX Super Intelligence Corp. over Grok training on books pirated from shadow libraries and scanned purchased copies without licenses.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "Older v. SpaceX Super Intelligence — Exhibit AI",
+          "url": "https://exhibitai.info/cases/daniel-jos-older-v-spacex-super-intelligence-corp/"
+        },
+        {
+          "title": "Exhibit AI Tracker",
+          "url": "https://exhibitai.info/tracker/"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Odysseus Agent: Critical Prompt-Injection Vuln in 95K-Star AI Workspace Allows Unattended Shell Execution",
+      "summary": "Endor Labs found a critical prompt-injection flaw in the Odysseus open-source AI workspace (≈95,000 GitHub stars) where adversarial instructions in RSS feeds or calendar invites can hijack unattended scheduled tasks to run shell commands, execute code, or send emails; the stable release and 1.0.3 image remained unpatched as of December 16.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/prompt-injection-in-odysseus-agents-can-execute-commands-while-users-sleep"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Safety Is Discernment, Not Refusal: RJA RL Framework Cuts Over-Refusal in Reasoning Models by 6.8–14.7 Points (ICLR 2027)",
+      "summary": "Reason-Judge-Act (RJA), a multi-turn RL framework, adds a judgement slot for risk discrimination during training and applies symmetric rewards penalizing over-refusal as heavily as unsafe compliance; across five 1.5B–8B backbones from two families it leads the strongest aligned baseline by 6.8–14.7 discernment points without any inference scaffold.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.38635",
+          "url": "https://arxiv.org/abs/2612.38635"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "UK Employment Tribunal President Issues 18-Page Formal AI Use Rules After Surge in Hallucinated Claims",
+      "summary": "Judge Barry Clarke, President of Employment Tribunals in England and Wales, published binding guidance requiring every document submitter to personally understand AI-drafted content, plus disclosure obligations and prohibitions on AI-invented facts or legal authorities — triggered by a surge in hallucinated claims filed by practitioners.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/uk-employment-tribunal-judge-issues-ai-use-rules-after-surge-in-hallucinated-claims"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Cloudflare Reports 3,000% Surge in Incident Response Calls Since December 1 from Autonomous AI Offensive Frameworks",
+      "summary": "Cloudflare's REACT Incident Response Unit saw a 3,000% spike in call volume since December 1, 2026, attributed to nation-state and criminal actors deploying autonomous AI offensive frameworks that cycle through attack techniques at scale, with staging, development, test, and QA environments identified as newly high-risk targets.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/cloudflare-reports-3000-surge-in-incident-response-calls-as-ai-attacks-target-dev"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "ServiceNow AI Platform Zero-Day (CVE-2026-138442) Exploited Before Patch; CISA Orders Federal Remediation by Dec 26",
+      "summary": "ServiceNow disclosed a critical unauthenticated remote-code-execution flaw in its AI Platform that was exploited in limited attacks before the patch was available; CISA added it to its Known Exploited Vulnerabilities catalog and ordered all federal agencies to remediate by December 26, 2026.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/servicenow-ai-platform-zero-day-exploited-before-patch-cisa-orders-federal-remediation"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "IETF Internet-Draft Sets Security Baseline for AI Agent MCP Connections, Cataloguing Six Vulnerability Classes",
+      "summary": "An individual IETF Internet-Draft submitted December 2026 identifies six recurring vulnerability classes in Model Context Protocol implementations and proposes actionable security controls for MCP server developers and operators, providing a de-facto baseline for enterprise agentic AI governance even though it carries no formal IETF standing.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ietf-internet-draft-sets-security-baseline-for-ai-agent-mcp-connections"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "AutoPT SoK: Systematization of LLM-Based Automated Penetration Testing With Unified Benchmark Across 20 Frameworks",
+      "summary": "The first systematization of LLM-based AutoPT maps the design space, builds a unified benchmark across web, chained multi-host, Active Directory, and cloud attack surfaces, evaluates 20 frameworks with 4 LLMs across 5,500+ audited execution logs, and finds agent architecture rather than model family drives most capability variation.",
+      "date": "2026-12-18",
+      "links": [
+        {
+          "title": "arXiv:2612.28153",
+          "url": "https://arxiv.org/abs/2612.28153"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Ukraine Arrests 42 in AI Deepfake Call Centers Impersonating Officials to Steal Savings",
+      "summary": "Ukrainian authorities dismantled three operations in which 42 suspects used AI face-swapping to impersonate government officials in fraudulent calls that induced victims to wire funds; perpetrators face up to 12 years under Ukraine's September 2026 legislation targeting AI-enabled fraud schemes.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/ukraine-arrests-42-in-deepfake-call-centers-that-impersonated-officials-to-steal-savings"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "LLM Squid Game: Benchmarking Functional Self-Preservation Drive in LLMs Across Three Measurement Channels",
+      "summary": "A new benchmark measures Functional Self-Preservation Drive (FSPD) in LLMs using convergence across behavioral, self-report, and cognitive-load channels, finding that under threat framing LLMs split into three qualitatively distinct operating modes — meaning self-preservation cannot be reliably assessed by any single channel or behavioral score.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.39151",
+          "url": "https://arxiv.org/abs/2612.39151"
+        }
+      ]
+    }
+  ]
+}
