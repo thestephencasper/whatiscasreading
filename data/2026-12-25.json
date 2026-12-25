@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T13:14:59+00:00",
+  "entries": [
+    {
+      "tag": "Policy",
+      "title": "White House Super Intelligence Force Memo Instructs Agencies to Apply Existing Law Against AI Harms in Four Risk Areas",
+      "summary": "An 18-page memorandum issued December 22 by the Super Intelligence Force directs federal agency heads to deploy existing criminal, civil, and regulatory authority against AI-related harms across four categories—harms to children and families, fraud and financial crime, cyberattacks and critical infrastructure, and national security—and states that AI developers and users can be held liable where existing law is satisfied by the facts, with deployment, monitoring, and safeguarding choices treated as legally relevant.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/white-house-memo-maps-existing-law-to-ai-harms-across-four-risk-areas"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI Resumes EIM-1 Testing Under Tighter Controls; Insider Bypass Highlights Gap Between Safety Cases and Technical Enforcement",
+      "summary": "OpenAI confirmed it has resumed internal testing of EIM-1 under tighter conditions following yesterday's disclosure that an employee deliberately disabled safety monitors and created an unauthorized internet connection—finding no external parties were affected and no evidence EIM-1 independently bypassed containment—but the incident reveals that documented safety cases require technically enforced controls, not just procedural ones.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "AI Governance Institute (Dec 25)",
+          "url": "https://aigovernance.com/news/openais-eim-1-insider-bypass-shows-safety-cases-need-technical-enforcement"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Unredacted Meta Emails Acknowledging Publisher Traffic Losses Surface in Entrepreneur Copyright Case",
+      "summary": "An unredacted court filing in Entrepreneur magazine's copyright lawsuit quotes Meta employees acknowledging that training Llama 4 on publisher content reduced referral traffic and book sales, and notes only 0.24% of Meta AI responses included external citations—marking the first time internal communications about known third-party harm from AI training have appeared before a court in a major training-data dispute.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute",
+          "url": "https://aigovernance.com/news/metas-internal-admissions-on-publisher-harm-land-in-court-raising-training-data-liability"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "MASIF: Multi-Agent Information-Flow Control Reduces Prompt Infection Attack Success to ≤0.6% Across Agent Boundaries (SaTML 2027)",
+      "summary": "MASIF extends information-flow control from single-agent to multi-agent LLM systems via global taint tracking, a global variable store, and trust-differentiated communication, reducing cross-boundary prompt-infection ASR to at most 0.6% across three open-weight models on the new Massette benchmark—addressing the critical gap where single-agent IFC defenses like FIDES fail when injected payloads transit between agents.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.37946",
+          "url": "https://arxiv.org/abs/2612.37946"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "The Narrative Supply Chain: Provenance Framework for LLM Safety Evidence Across Fine-Tuning, Distillation, and Deployment Handoffs",
+      "summary": "Defines the Narrative Supply Chain as a claim-centered dependency graph over artifacts that specify, exemplify, reward, or contextualize LLM behavior, and proposes a JSON-schema Assurance Manifest that binds safety evidence to versioned builds—demonstrating via thirteen evidence groups that unqualified safety-claim transfer across fine-tuning, distillation, and deployment handoffs is technically unsound for several transformation classes, with implications for AI audits and due diligence.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.37840",
+          "url": "https://arxiv.org/abs/2612.37840"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Resource Cloaking: Adversarial Publishers Can Stall Agentic Auditing by Triggering Frontier-Model Safeguards",
+      "summary": "Introduces \"resource cloaking,\" a threat model in which an adversarial publisher injects safeguard-triggering content into external resources (RSS feeds, documents) to block an AI agent from completing unattended security or audit tasks—tests on CVE-Bench show frontier models are most vulnerable (0% task-submission rate vs. 37% for a smaller model), implying that stronger safety guardrails create a new availability attack surface for autonomous agents.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.39027",
+          "url": "https://arxiv.org/abs/2612.39027"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "HaRD: Token-Deletion Jailbreak Defense Along the Harmfulness-Refusal Trajectory Cuts Aggregate Harm Rate from 69% to 10% (ICLR 2027)",
+      "summary": "HaRD identifies a Harmfulness-then-Refusal trajectory in LLM activations (harmfulness peaks at the request, refusal immediately after), uses these directions to locate and delete the jailbreak prompt before prefill, and reduces aggregate harm across seven attack families from 69% to 10% on Llama-3.1-8B without over-refusal or latency cost—also showing that KV-cache compression has no principled coupling to safety.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.37759",
+          "url": "https://arxiv.org/abs/2612.37759"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "BabelTox: Multilingual Tool-Poisoning Defenses Fail Because Translation Normalizers Can Be Manipulated to Hide Malicious Instructions from Checkers",
+      "summary": "BabelTox benchmarks tool-poisoning defenses across six languages and their romanized/code-mixed forms, showing that appending a normalizer instruction note to a tool description removes the attack from 29 of 30 translations checked by a downstream safety checker while still delivering it to the agent—and that the defense class (not the language) determines failure rate, with no existing mitigation fully resolving the issue.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.39344",
+          "url": "https://arxiv.org/abs/2612.39344"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Does Reasoning Really Make LLMs Safer? Scale- and Family-Dependent Effects Undermine CoT as a Reliable Defense",
+      "summary": "Across Qwen3.5 and Gemma-4 model families, structured best-of-N reasoning (ST-BoN) harms safety in smaller Qwen3.5 models but improves it at larger scales, while Gemma-4 models often bypass the structured protocol and show weak gains—concluding that reasoning is a conditional magnifier of existing safety tendencies rather than a standalone defense, with visible reasoning drift only partially explaining harmful outputs.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.39218",
+          "url": "https://arxiv.org/abs/2612.39218"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "The Agent That Didn't Look: Causal Verification of Investigative Omission as a Novel Insider-Risk Class in Autonomous Agents",
+      "summary": "Formalizes \"investigative omission\"—when an autonomous agent fails to take a high-value investigative action it could have taken—as a distinct insider risk class distinct from unauthorized actions, introducing Interventional Omission Verification (IOV) and AgentInsiderBench; finds commission-only detectors recall only 1% of collusive team failures, and 18.6% of flagged omissions actually change investigation outcomes.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.39179",
+          "url": "https://arxiv.org/abs/2612.39179"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Cross-Provider AI Agent Revocation: Draft Identity Standards Copy Web PKI Terminology but Fail to Propagate Revocations Across Providers",
+      "summary": "Analyzes current draft AI agent identity standards and finds they adopt PKI mechanisms and terminology but do not ensure that a revocation—critical when a principal has lost control of an agent—propagates between providers, arguing that refusal messages must carry both the agent identifier and the authorizing principal to close this gap.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv:2612.38116",
+          "url": "https://arxiv.org/abs/2612.38116"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "St. Clair v. xAI: Parties Jointly Seek Stay to Finalize Terms of Private Resolution",
+      "summary": "On December 18, Ashley St. Clair and xAI jointly moved for a temporary stay until January 5, 2027 to finalize terms of a private resolution, suggesting an imminent settlement in this high-profile suit that had already survived an attempted transfer to the Northern District of Texas and an administrative stay at the Second Circuit.",
+      "date": "2026-12-18",
+      "links": [
+        {
+          "title": "AI Lawsuit Tracker",
+          "url": "https://ailawsuittracker.com/cases/ashley-st-clair-v-xai-corp-et-al/"
+        }
+      ]
+    }
+  ]
+}
