@@ -189,6 +189,16 @@ didn't fetch one, go back and fetch it now rather than falling back to web_searc
     itself — the homepage is a JavaScript app and a plain fetch returns only placeholder
     template text. Each item's "links" field points to primary sources to link in entries.
 
+ALSO CHECK EVERY RUN — https://legislationtracker.ai/ (Open Intelligence Foundation's tracker
+of AI bills in Congress and the states, AI lawsuits, and AI legislation in China, the EU, and
+the UK). Do NOT fetch this one: the site is a JavaScript app that returns an empty page. Its
+records from the last 7 days are already provided later in this prompt, under
+"LEGISLATIONTRACKER.AI — THIS WEEK'S BILL AND LAWSUIT ACTIVITY". Read that whole list and
+consider every item for POLICY and LAWSUIT entries. Many will be routine (a committee
+referral, a scheduling order, a bill that barely touches AI) — include only the substantive,
+on-topic ones, and link the primary source given with the record. If that section is missing,
+the site was unavailable today; just cover the category with the other trackers and searches.
+
 Rules for these fetches:
 - These pages list MANY items, most of them old. Apply the same 7-day cutoff as everything
   else: take only what is dated on or after the cutoff you computed above, and record that
