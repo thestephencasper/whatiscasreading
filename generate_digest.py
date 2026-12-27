@@ -10,10 +10,12 @@ Runs once per day. It:
 The Anthropic API key is read from the ANTHROPIC_API_KEY environment variable.
 """
 
+import html
 import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -359,6 +361,99 @@ def normalize_entries(entries: list) -> list:
     return entries
 
 
+# The agent sometimes writes a correct summary but links the wrong arXiv ID. We compare
+# each entry with the linked paper's real title + abstract by word overlap. On 20 links
+# checked by hand, correct ones scored >= 0.59 and wrong ones <= 0.13.
+ARXIV_LINK = re.compile(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})")
+ARXIV_MIN_MATCH = 0.35  # below this, the link is treated as wrong
+ARXIV_MIN_REPAIR = 0.5  # a replacement paper must match at least this well
+ARXIV_DELAY_SECONDS = 3  # arXiv asks automated clients to wait between requests
+STOPWORDS = set(
+    "the and for that with from this are its into can not but than only they their which "
+    "have has been also over more most such these those model models language large llm "
+    "llms show shows using use".split()
+)
+
+
+def arxiv_get(path: str) -> httpx.Response:
+    time.sleep(ARXIV_DELAY_SECONDS)
+    return httpx.get(f"https://arxiv.org/{path}", timeout=30, follow_redirects=True)
+
+
+def match_score(entry_text: str, paper_text: str) -> float:
+    """Share of the entry's distinctive words (by 6-letter stem) found in the paper text."""
+
+    def stems(text: str) -> set:
+        words = re.findall(r"[a-z0-9]+", text.lower())
+        return {w[:6] for w in words if len(w) > 2 and w not in STOPWORDS}
+
+    wanted = stems(entry_text)
+    return len(wanted & stems(paper_text)) / len(wanted) if wanted else 0.0
+
+
+def arxiv_listing_papers() -> dict:
+    """{arXiv id: title + abstract} from the same daily listings the agent reads."""
+    papers = {}
+    for cat in ARXIV_CATEGORIES:
+        resp = arxiv_get(f"list/{cat}/new")
+        resp.raise_for_status()
+        for block in resp.text.split("<dt>")[1:]:
+            found = re.search(r'href\s*=\s*"/abs/(\d{4}\.\d{4,5})', block)
+            if found:
+                body = block.split("list-title", 1)[-1]
+                papers[found.group(1)] = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    return papers
+
+
+def verify_arxiv_links(entries: list) -> list:
+    """Repair or remove arXiv links that point at a different paper than the entry."""
+    listings = None
+    kept = []
+    for entry in entries:
+        text = f"{entry.get('title', '')} {entry.get('summary', '')}"
+        links = []
+        for link in entry.get("links") or []:
+            found = ARXIV_LINK.search(link.get("url", ""))
+            if not found:
+                links.append(link)
+                continue
+            try:
+                resp = arxiv_get(f"abs/{found.group(1)}")
+                if resp.status_code != 404:
+                    resp.raise_for_status()
+                paper = " ".join(
+                    html.unescape(m)
+                    for m in re.findall(
+                        r'<meta name="citation_(?:title|abstract)" content="(.*?)"',
+                        resp.text,
+                        re.DOTALL,
+                    )
+                )
+                if resp.status_code != 404 and not paper:
+                    raise ValueError("no title or abstract on the arXiv page")
+                if match_score(text, paper) >= ARXIV_MIN_MATCH:
+                    links.append(link)
+                    continue
+                if listings is None:
+                    listings = arxiv_listing_papers()
+            except (httpx.HTTPError, ValueError) as e:
+                # Couldn't check it (arXiv down or changed): keep it rather than lose papers.
+                print(f"Could not verify arXiv {found.group(1)}, keeping it: {e!r}")
+                links.append(link)
+                continue
+            best = max(listings, key=lambda i: match_score(text, listings[i]), default=None)
+            if best and match_score(text, listings[best]) >= ARXIV_MIN_REPAIR:
+                print(f"Fixed arXiv link {found.group(1)} -> {best}: {entry.get('title')}")
+                links.append({**link, "url": f"https://arxiv.org/abs/{best}"})
+            else:
+                print(f"Removed wrong arXiv link {found.group(1)}: {entry.get('title')}")
+        if links or not entry.get("links"):
+            kept.append({**entry, "links": links})
+        else:
+            print(f"Dropped entry with no valid link left: {entry.get('title')}")
+    return kept
+
+
 def write_digest(date_str: str, entries: list) -> Path:
     payload = {
         "date": date_str,
@@ -432,7 +527,7 @@ def main() -> int:
         print(last_reply)
         sys.exit(f"Parse error: {last_error}")
 
-    entries = normalize_entries(entries)
+    entries = verify_arxiv_links(normalize_entries(entries))
     out = write_digest(date_str, entries)
     print(f"Wrote {len(entries)} entries to {out}")
 

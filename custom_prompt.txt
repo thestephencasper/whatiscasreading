@@ -219,6 +219,20 @@ Rules for these fetches:
    "AI safety news", "AI policy news", "AI lawsuit", "AI regulation" — to catch major stories
    you might not have thought to search for directly. Don't rely only on narrow queries.
 
+MANDATORY SEARCH ROUND: after the tracker and arXiv fetches come back, and BEFORE you draft any
+entries, run AT LEAST 8 web_search queries. The trackers and listings alone are never enough —
+they miss major news. Cover at least these, one or more queries each:
+  1. broad AI news from this week
+  2. AI safety news and AI incidents
+  3. frontier developers (OpenAI, Anthropic, Google DeepMind, Meta, xAI)
+  4. US federal AI policy and politics (White House, Congress, CAISI)
+  5. US state AI legislation
+  6. AI policy in the EU, UK, and China
+  7. AI lawsuits
+  8. arXiv papers on jailbreaks, red-teaming, or AI safety evaluations
+Do this even if the trackers already gave you 10+ good entries. Before you write the JSON,
+verify that you actually ran at least 8 searches this run; if not, go back and run the rest.
+
 Then:
 - De-duplicate across sources before writing entries.
 - If a single content type genuinely has nothing in its window (e.g. a quiet weekend for
