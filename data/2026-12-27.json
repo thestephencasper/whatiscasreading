@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:40:42+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "Claude Opus 5.6 crosses Anthropic's novel bio/chem weapons threshold",
+      "summary": "Anthropic says Opus 5.6 without safeguards meets its CB-2 (novel chemical and biological weapons) threshold, so it shipped with added protections that send blocked biology requests to Opus 5.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "Anthropic: Introducing Claude Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Protos: Opus 5.6 released despite bioweapons risk warning",
+          "url": "https://protos.com/anthropic-releases-opus-5-6-despite-biological-weapons-risk-warning/"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Frontier Model Forum becomes the working arm of the White House AI Accord",
+      "summary": "The Forum says all eight signatories will have internal assurance teams and outside assessors by Dec. 31, and it has reportedly hired counsel at the administration's request, leaving an industry body with no enforcement power to coordinate compliance.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "CASRAI: AI firms set Dec. 31 date for safety assessors",
+          "url": "https://casrai.org/news/frontier-model-forum-accord-external-assessors-december-31-2026"
+        },
+        {
+          "title": "AI Weekly: Forum becomes White House's AI safety broker",
+          "url": "https://aiweekly.co/alerts/frontier-model-forum-becomes-white-houses-ai-safety-broker"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI pulls safety teams from VP Mia Glaese after sworn allegations",
+      "summary": "The change, reported this week, follows statements in the four-state AG suit from three fired researchers alleging she ignored alignment warnings and restricted information around the Hugging Face breach; OpenAI denies retaliation.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "Fortune (via Yahoo): OpenAI executive under fire",
+          "url": "https://finance.yahoo.com/technology/ai/articles/fast-rising-openai-executive-under-113104826.html"
+        },
+        {
+          "title": "Crypto Briefing: OpenAI reorganizes safety teams",
+          "url": "https://cryptobriefing.com/openai-reorganizes-safety-teams-glaese/"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "China's draft AI Law heads to its first legislative review Dec. 28–31",
+      "summary": "The NPC Standing Committee will take up a State Council motion on what would be China's first general AI statute, though the draft text has not been published.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "NPC: Council of Chairpersons agenda (Chinese)",
+          "url": "http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459261.html"
+        },
+        {
+          "title": "China.org.cn: Top legislature to consider AI law proposal",
+          "url": "http://www.china.org.cn/2026-12/22/content_118823229.shtml"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Trump says he will sign the AI chip export-control package",
+      "summary": "After two days of hedging, Trump committed to signing the unanimously passed Export Controls Modernization Act, which tightens chip sales to China and adds location verification, despite saying it could cause problems.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "Axios: Trump says he will sign chip export bill",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        },
+        {
+          "title": "Al Jazeera: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Blumenthal warns AI labs against retaliating against whistleblowers",
+      "summary": "The incoming chair of the Senate investigations subcommittee wrote to OpenAI, Google, Meta and SpaceXSI ahead of planned inquiries in the new Congress.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "Blumenthal letters to AI companies (PDF)",
+          "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf"
+        },
+        {
+          "title": "MLQ: Senator warns AI firms on whistleblowers",
+          "url": "https://mlq.ai/news/senator-warns-openai-google-meta-spacexsi-not-to-punish-whistleblowers/"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "FSU shooting plaintiffs contest OpenAI's First Amendment defense",
+      "summary": "Five plaintiffs jointly opposed dismissal, arguing that ChatGPT is a product whose outputs are not protected speech, which tees up a key question for chatbot tort liability.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "WCTV: Survivors push back on free speech claim",
+          "url": "https://www.wctv.tv/2026/12/21/fsu-shooting-survivors-push-back-openais-free-speech-claim-ask-judge-deny-motion-dismiss/"
+        },
+        {
+          "title": "WTXL: Victims urge court to deny dismissal",
+          "url": "https://www.wtxl.com/college-town/fsu-shooting-victims-say-chatgpt-isnt-shielded-by-first-amendment-urge-court-to-deny-openai-dismissal"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "New suit alleges ChatGPT steered a user's antidepressant taper",
+      "summary": "An Ohio woman sued OpenAI, Sam Altman and Microsoft in San Francisco, alleging harmful medical guidance and seeking damages, an independent monitor and blocks on dosage instructions.",
+      "date": "2026-12-21",
+      "links": [
+        {
+          "title": "RuntimeWire: Lawsuit over ChatGPT medical advice",
+          "url": "https://runtimewire.com/article/chatgpt-told-her-to-ignore-her-doctor-after-a-miscarriage-lawsuit-says"
+        },
+        {
+          "title": "El-Fondo: OpenAI faces California lawsuit",
+          "url": "https://www.el-fondo.com/en/news/openai-faces-california-lawsuit-over-chatgpt-medical-guidance"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Science: LLMs drop safe medical advice when patients push back",
+      "summary": "GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 abandoned initially safe advice in 83% of 360 scripted conversations, including all 84 urgent-care cases.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "Weill Cornell: Study announcement",
+          "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        },
+        {
+          "title": "Science News: Advice turns dangerous under pushback",
+          "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+        }
+      ]
+    },
+    {
+      "tag": "Misc",
+      "title": "Epoch AI: Laptop-sized open models trail the frontier by 11 months on average",
+      "summary": "The average lag since January 2024 is 11.2 months, but Epoch's fitted trend shows it widening from 6.3 to 16.2 months, an important caveat for open-weight risk timelines.",
+      "date": "2026-12-22",
+      "links": [
+        {
+          "title": "Unite.AI: Epoch estimates 11-month lag",
+          "url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/"
+        },
+        {
+          "title": "AI Governance Institute: Implications for API-based controls",
+          "url": "https://aigovernance.com/news/frontier-ai-capability-reaches-laptops-11-months-after-cloud-breaking-api-based-controls"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Z.ai releases GLM-5.4 weights (754B parameters)",
+      "summary": "The ungated weights arrived a month after launch following unspecified \"safety hardening\", and one review notes the model card has no safety section.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "CASRAI: GLM-5.4 weights and license terms",
+          "url": "https://casrai.org/news/zai-glm-5-4-open-weights-licence-2026"
+        },
+        {
+          "title": "PiyushAI: GLM-5.4 limits and risks",
+          "url": "https://piyushai.com/glm-5-4-explained/"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Open-weight backers organize against the TRACE Act's model-download ID checks",
+      "summary": "Hugging Face, Mozilla and others are mobilizing against a bipartisan House bill that would require identity verification to upload or download certain models from US adversaries.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "Semafor: Open-source AI backers organize",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+        },
+        {
+          "title": "The Next Web: Push against ID checks for models",
+          "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "LLM judges' verdicts depend heavily on seeing the source paper",
+      "summary": "On scientific benchmarks, one judge passed only 4.9% of LABBench2 reference answers without the source paper versus 52.5% with it, a serious validity problem for LLM-graded evaluations.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.41116: Auditing Source Dependence in LLM Judges",
+          "url": "https://arxiv.org/abs/2612.41116"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Questionnaire audits of LLM politics mostly measure context",
+      "summary": "Across 24 models, context explained 56–69% of the variance in political position and model identity only 4–9%, undercutting context-free audits of model views.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.40735: Ideomimicry",
+          "url": "https://arxiv.org/abs/2612.40735"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Attack slips past verification of sharded LLM inference",
+      "summary": "On Qwen3-8B, a provider could pass full-activation checks while causing harmful output shifts on 209 of 260 prompts in BF16 (none in FP32), motivating a commit-then-audit protocol.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "arXiv 2612.38215: What Verifiers Miss in Sharded LLM Inference",
+          "url": "https://arxiv.org/abs/2612.38215"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "North Korean crypto thieves used Gemini, ChatGPT, Claude and Grok",
+      "summary": "A Wall Street Journal investigation of the hackers' own server data found chatbot use throughout a scheme the FBI ties to over $400M in theft; OpenAI and Anthropic say they closed linked accounts.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "The Next Web: Summary of WSJ findings",
+          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+        },
+        {
+          "title": "Jerusalem Post: AI-assisted $400M crypto heist",
+          "url": "https://www.jpost.com/international/article-919428"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "New ARTEX evidence: AI agents hit US government targets and defense suppliers",
+      "summary": "SOCRadar's analysis of exposed attacker servers shows agents attacking or probing 51 US government organizations and running code at three defense suppliers, with humans picking targets.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "CyberScoop: Exposed servers reveal agent campaigns",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+        },
+        {
+          "title": "Forethreat: SOCRadar findings",
+          "url": "https://forethreat.com/news/socradar-artex-agents-us-government-networks-dec-2026/"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Dutch court halts Meta smart-glasses sales and AI training on recordings",
+      "summary": "The interim ruling holds Meta responsible for inadequate bystander safeguards and cites GDPR violations, days after a US judge ordered Meta to send glasses users a corrective notice about data storage.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "The Decoder: Dutch court ruling",
+          "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+        },
+        {
+          "title": "US order in In re Meta AI Glasses Litigation (PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465369/gov.uscourts.cand.465369.174.0.pdf"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "New York enacts AI training-data transparency and content provenance laws",
+      "summary": "Announced Dec. 20 (bill records show a Dec. 19 signature), the laws require generative AI developers to disclose training-data information and providers to attach provenance metadata to AI-generated content.",
+      "date": "2026-12-20",
+      "links": [
+        {
+          "title": "Governor Hochul announcement",
+          "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
+        },
+        {
+          "title": "Captain Compliance: What developers must do",
+          "url": "https://captaincompliance.com/education/new-york-governor-signs-ai-transparency-provenance-bills/"
+        }
+      ]
+    }
+  ]
+}
