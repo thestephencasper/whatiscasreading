@@ -293,7 +293,7 @@ def run_agent(client: anthropic.Anthropic, prompt: str) -> str:
         # We don't need the incremental tokens, so we just collect the final message.
         with client.messages.stream(
             model=MODEL,
-            max_tokens=24000,
+            max_tokens=48000,  # covers thinking + tool calls + JSON; 24000 was often truncated
             thinking={"type": "adaptive"},
             output_config={"effort": EFFORT},
             # Auto-cache the last block too, so accumulated search results carry over
