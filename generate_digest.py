@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 import anthropic
 import httpx
 
-MODEL = "claude-sonnet-4-6"
+MODEL = "claude-sonnet-5-6"
 EFFORT = "high"  # thinking depth / token spend: low | medium | high | max
 MAX_WEB_SEARCHES = 50  # cap server-side web searches per run (each costs ~$0.01)
 MAX_WEB_FETCHES = 12  # cap page fetches per run (the trackers in custom_prompt.txt)
@@ -266,8 +266,8 @@ def run_agent(client: anthropic.Anthropic, prompt: str) -> str:
     # 400s ("container_id is required ...", "source tool ... not found") and, when
     # worked around, very long multi-round loops. This digest only gathers links,
     # so it gains nothing from dynamic filtering. The basic variant does no code
-    # execution, so pause_turn resumes cleanly with the documented [user, assistant]
-    # pattern below.
+    # execution, so pause_turn resumes cleanly by appending each paused
+    # reply, as below.
     # web_fetch lets Claude open the bill/lawsuit trackers named in custom_prompt.txt
     # instead of hoping a search engine surfaces them. It only fetches URLs already
     # present in the conversation, which the prompt's tracker list satisfies. Basic
@@ -306,14 +306,11 @@ def run_agent(client: anthropic.Anthropic, prompt: str) -> str:
         ) as stream:
             response = stream.get_final_message()
 
-        # Server-side tool loop hit its internal limit; re-send to continue. With the
-        # basic web_search variant the response is self-contained, so resetting to
-        # [user, assistant] (the documented pause_turn pattern) is correct.
+        # Server-side tool loop hit its internal limit; re-send to continue. Keep EVERY
+        # paused reply, unchanged: later replies can refer to earlier tool calls, and
+        # Claude 5.5+ models reject a history with earlier turns edited or missing.
         if response.stop_reason == "pause_turn":
-            messages = [
-                {"role": "user", "content": user_content},
-                {"role": "assistant", "content": response.content},
-            ]
+            messages.append({"role": "assistant", "content": response.content})
             continue
 
         text = "".join(b.text for b in response.content if b.type == "text")
