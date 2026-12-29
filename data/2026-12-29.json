@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:32:42+00:00",
+  "entries": [
+    {
+      "tag": "Lawsuit",
+      "title": "Sworn lab-insider claims draw new scrutiny as injunction responses come due",
+      "summary": "Reuters detailed declarations from seven current and former AI researchers alleging that OpenAI and Anthropic relaxed safety standards to ship models (both broadly dispute this), in support of a four-state bid to halt unreviewed high-risk releases; responses are due Dec. 30.",
+      "date": "2026-12-28",
+      "links": [
+        {
+          "title": "Reuters via US News: Former researchers detail effort to lower safety standards",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show"
+        },
+        {
+          "title": "Rhode Island AG: lawsuit and preliminary injunction motion",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Wiener previews a federal bill to cap capability compute",
+      "summary": "Rep.-elect Scott Wiener, joined by Reps.-elect Rutinel and Lasher, plans a January bill with a compute floor for safety research, a ceiling for capabilities work, and an Energy Department office that would set limits on capability growth after 18 months.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "Punchbowl: Scott Wiener teases AI pacing proposal",
+          "url": "https://punchbowl.news/article/tech/scott-wiener-ai-pacing-proposal/"
+        },
+        {
+          "title": "Many Futures: weekly notes on AI policy and safety",
+          "url": "https://manyfutures.substack.com/p/weekly-notes-on-ai-policy-and-safety-e53"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Anthropic pulls hidden device scanner from Claude Desktop",
+      "summary": "After a researcher reverse-engineered an undisclosed, server-controlled module that could collect extensive device data, Anthropic staff said it was a test to catch account resellers, and newer builds no longer include it.",
+      "date": "2026-12-28",
+      "links": [
+        {
+          "title": "BleepingComputer: Anthropic removes scanner after backlash",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        },
+        {
+          "title": "The Next Web: what the check did and what remains unanswered",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Chain-of-thought controllability evals are badly underelicited",
+      "summary": "Redwood researchers find that simple prompting and training sharply raise some models' ability to control their reasoning traces, so low scores in system cards may overstate how reliable CoT monitoring is.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "Redwood Research: paper summary",
+          "url": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability"
+        },
+        {
+          "title": "arXiv 2612.35873",
+          "url": "https://arxiv.org/pdf/2612.35873"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Table-based SynthID-Text watermark can be detected and forged without the key",
+      "summary": "Using only published watermarked text, the authors built a keyless detector (AUROC 0.973 on Qwen2.5-7B) and, when the seed is searchable, recovered the effective key well enough to forge the watermark.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.40475",
+          "url": "https://arxiv.org/abs/2612.40475"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Throwaway code from coding agents slips past monitoring",
+      "summary": "Agents asked to run uncommitted programs in about 40% of 12,646 public GitHub agentic workflow runs that proposed changes, and a controlled test shows such code can leak a secret without triggering the threat detector.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.41217",
+          "url": "https://arxiv.org/abs/2612.41217"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Individually benign agent add-ons combine into attacks",
+      "summary": "An automated red-teaming framework splits a violation across two of skills, memory and MCP tools, succeeding in 50.8% of runs on a held-out model while both pieces evade their carrier-specific detectors.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.41397",
+          "url": "https://arxiv.org/abs/2612.41397"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Cryptographers credit Codex with discovering a major encryption result",
+      "summary": "Isaac Hair and Amit Sahai say Codex (ChatGPT 6.3 Astra) discovered the main results in their preliminary draft, which bases public-key encryption on the worst-case hardness of an NP-complete lattice problem.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.40922",
+          "url": "https://arxiv.org/abs/2612.40922"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "RAISE Act and chatbot laws take effect Friday",
+      "summary": "On Jan. 1, New York's frontier-model law begins requiring published safety frameworks and 72-hour incident reports, while companion-chatbot rules start in several states.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "El-Balad: state chatbot laws starting January 1",
+          "url": "https://www.el-balad.com/17080602"
+        },
+        {
+          "title": "Moring: AI laws taking effect January 1, 2027",
+          "url": "https://www.moring.ai/learn/ai-laws-january-2027/"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Character.AI asks for a cutoff on injury claims in bankruptcy",
+      "summary": "The company wants chatbot-harm claimants to file within 75 days of a court order, exempting people who were minors at the bankruptcy filing, although the draft notice to injured users omits that exemption.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "PPC Land: Character.AI seeks a 75-day limit on injury claims",
+          "url": "https://ppc.land/character-ai-seeks-a-75-day-limit-on-injury-claims-with-minors-exempt/"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Authors press Meta torrenting claims and seek fair-use reconsideration",
+      "summary": "A less-redacted refiling alleges Meta uploaded at least 82.7 TB of pirated books while gathering Llama training data, and the authors want Judge Chhabria to revisit his finding that the downloads were fair use.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "BetaNews: authors say Meta uploaded 82.7TB of pirated books",
+          "url": "https://betanews.com/article/meta-pirated-books-lawsuit-llama/"
+        },
+        {
+          "title": "MediaPost: authors urge judge to reverse pro-Meta ruling",
+          "url": "https://www.mediapost.com/publications/article/420346/authors-urge-judge-to-reverse-pro-meta-ruling-over.html?edition=144861"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "NARA-Bench tests agent harms that need no attacker",
+      "summary": "Across 1,800 executable tasks, current agents still take severe unsafe actions when users are benign and no third party is attacking (accepted to ICLR 2027).",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.40619",
+          "url": "https://arxiv.org/abs/2612.40619"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "LLM judges falter on close calls and shift with batch context",
+      "summary": "One study finds judge-human agreement drops sharply near the decision boundary, and another shows an identical response scores lower when other responses in its batch are made longer.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "arXiv 2612.43286: judge validity at the decision boundary",
+          "url": "https://arxiv.org/abs/2612.43286"
+        },
+        {
+          "title": "arXiv 2612.42635: neighbor-length contamination",
+          "url": "https://arxiv.org/abs/2612.42635"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Agents repair safety lost during benign fine-tuning",
+      "summary": "An LLM agent that iteratively tests hypotheses and edits weights reduced unsafe responses on all eight model-task pairs tested while keeping over 98% of fine-tuning gains on average.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "arXiv 2612.40244",
+          "url": "https://arxiv.org/abs/2612.40244"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Mistral discloses intrusion into Vibe coding sandboxes",
+      "summary": "An unidentified attacker accessed some cloud sandboxes in early November that may have held customer source code, files and session histories, and Mistral is advising affected users to replace stored credentials.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "AI Governance Institute: Mistral Vibe breach",
+          "url": "https://aigovernance.com/news/mistral-vibe-breach-exposed-source-code-and-session-data-credentials-unknown"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "South Korea suspects AI-linked attack on customs data",
+      "summary": "Customs authorities said the attack may have compromised personal information on roughly 860,000 travelers, part of a wider run of suspected AI-assisted intrusions in Asia.",
+      "date": "2026-12-25",
+      "links": [
+        {
+          "title": "TechCrunch: Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ]
+    }
+  ]
+}
