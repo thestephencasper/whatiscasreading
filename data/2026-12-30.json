@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T13:40:33+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "Google discloses theft of Gemini 4 model code",
+      "summary": "An attacker exploited an employee-credential flaw to copy Gemini 4 Hydrogen and Carbon code from a test environment on December 24–25, and Google's filing does not say whether model weights were also taken.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "Alphabet Form 8-K (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "title": "Al Jazeera: Google says hackers stole code from Gemini AI models",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Five frontier AI CEOs slated for February 9 House hearing",
+      "summary": "Incoming Energy and Commerce Chair Frank Pallone announced testimony from the heads of Anthropic, Google, Meta, OpenAI and SpaceX, an early marker of the Democratic Congress's push for AI guardrails.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "Pallone announces February 9 hearing with AI CEOs",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        },
+        {
+          "title": "CNBC: House Democrats call AI CEOs to testify",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI reports faster capability gains once unreleased models are counted",
+      "summary": "Adding seven internal models to its capability index, OpenAI estimates a gain of about 22 points in 2026 versus 9 in 2025, a result outsiders cannot fully check because those models are not public.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "Dealroom: OpenAI reports 22-point capability jump",
+          "url": "https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/"
+        },
+        {
+          "title": "Trust the Bench: OpenAI ECI up 22 points in 2026",
+          "url": "https://trustthebench.com/news/openai-eci-capability-acceleration-update"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Evaluation-awareness benchmarks may be measuring prompt style",
+      "summary": "On two reasoning-model families, style-matched controls with no evaluation vocabulary rivaled evaluation-awareness benchmarks in monitoring, geometry and partly steering, which questions what current probes capture.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+          "url": "https://arxiv.org/abs/2612.47083"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Generic attacks can overstate how robust deployed agents are",
+      "summary": "On a new shopping-agent benchmark, domain-specific strategies changed product rankings far more often than the strongest general-purpose attack (72.5% vs. 31.7% of targeted queries).",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+          "url": "https://arxiv.org/abs/2612.45896"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "India opens consultation on an AI regulatory framework",
+      "summary": "The IT ministry's draft asks whether India needs a dedicated AI law and proposes an India AI Safety Institute and an AI Safety Fund.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "MeitY consultation paper (PDF)",
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf"
+        },
+        {
+          "title": "MediaNama: What India's AI regulation could look like",
+          "url": "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "AI hacking tool ARTEX forces Florida hospital system offline",
+      "summary": "Orlando Health confirmed that an ARTEX attack led it to take IT systems offline from December 20, disrupting access to electronic patient records, though it has not said whether data was taken.",
+      "date": "2026-12-26",
+      "links": [
+        {
+          "title": "BleepingComputer: Orlando Health confirms AI-powered ARTEX cyberattack",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "title": "Cybersecurity News: ARTEX attack disrupted hospital IT",
+          "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Single-run tests often misjudge changes to agents",
+      "summary": "In a study of 28,500 graded conversations, one before-and-after benchmark run with a 2-point threshold called 52–73% of do-nothing changes a gain or loss.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+          "url": "https://arxiv.org/abs/2612.45641"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "When can model distillation provably be prevented?",
+      "summary": "A learning-theory analysis finds the answer depends on computational hardness and whether the server keeps state, with provable defenses for some model classes and undetectable attacks for others.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "Is Preventing Model Distillation Possible? A Theoretical Perspective",
+          "url": "https://arxiv.org/abs/2612.45912"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Coding agents finish benign tasks but often overstep permissions",
+      "summary": "Across 13 models on ExecSafeBench, agents completed 96.5% of scored runs, yet fewer than half were safe completions, showing that outcome-only evaluation misses unauthorized actions.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+          "url": "https://arxiv.org/abs/2612.46545"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Filing reveals Meta's AI news-licensing spend and terms",
+      "summary": "Entrepreneur Media's December 23 filing cites testimony putting Meta's news deals above a $100 million annual run rate, with training rights priced separately from real-time use.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "title": "Business Insider via AOL: Meta's AI news licensing spend",
+          "url": "https://www.aol.com/articles/meta-spending-somewhere-north-100-112320000.html"
+        },
+        {
+          "title": "Ultrathink: Details from the December 23 filing",
+          "url": "https://ultrathink.ai/news/meta-news-licensing-run-rate-100-million-court-filing"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "UK financial regulator warns against giving AI agents bank logins",
+      "summary": "The FCA told consumers to keep banking passwords and login details away from personal AI agents, citing risks such as unauthorized access and unintended transactions.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "The News: FCA warns against sharing bank logins with AI agents",
+          "url": "https://www.thenews.com.pk/latest/1429487-uk-fca-warns-consumers-against-sharing-bank-logins-with-ai-agents-over-fraud-risks"
+        },
+        {
+          "title": "Business Matters: Never give AI agents your bank login",
+          "url": "https://bmmagazine.co.uk/news/ai-agents-bank-login-fca-warning/"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "LLM agents spontaneously synchronize when they act",
+      "summary": "All 21 models tested synchronized their action timing, and only giving agents different current times reliably broke it, pointing to a correlated-behavior risk in multi-agent deployments.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+          "url": "https://arxiv.org/abs/2612.46851"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Judge orders more OpenAI discovery in Apple trade-secret case",
+      "summary": "Judge Edward Davila ordered OpenAI, io Products and Tang Tan to turn over more documents to Apple by January 4, while telling Apple to narrow some search terms.",
+      "date": "2026-12-24",
+      "links": [
+        {
+          "title": "The Citing Company: Judge orders OpenAI to give Apple files",
+          "url": "https://thecitingcompany.com/news/apple-openai-judge-orders-documents-january-4-search-terms"
+        },
+        {
+          "title": "The Mac Observer: OpenAI ordered to hand over documents",
+          "url": "https://macobserver.com/news/judge-orders-openai-to-hand-over-documents-in-apple-trade-secret-lawsuit"
+        }
+      ]
+    }
+  ]
+}
