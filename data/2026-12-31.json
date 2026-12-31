@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T13:54:50+00:00",
+  "entries": [
+    {
+      "tag": "News",
+      "title": "Wyoming becomes fourth state to declare a cyber emergency amid AI-linked attacks",
+      "summary": "Wyoming's Dec. 28 declaration, prompted partly by AI-assisted intrusions, follows ones in Maryland, Missouri and Kansas (where officials said an AI agent took personal data), showing that AI-enabled hacking is now triggering state emergency powers.",
+      "date": "2026-12-28",
+      "links": [
+        {
+          "title": "Law Commentary: Wyoming declares state of emergency",
+          "url": "https://www.lawcommentary.com/articles/wyoming-state-of-emergency-ai-cyberattacks"
+        },
+        {
+          "title": "Democracy Now: AI-assisted hackers steal Wyoming data",
+          "url": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "SpaceX reportedly trained Grok on Claude outputs for more than a year",
+      "summary": "After the New York Times report, Musk said he was the one who briefly cut off Claude at SpaceX and Tesla and called the training use trivially small, a case that tests how well labs can enforce anti-distillation terms against rivals that are also business partners.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "The Next Web: Musk disputes report",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+        },
+        {
+          "title": "SiliconANGLE: SpaceX access suspended over distillation",
+          "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "Sanders tells six AI CEOs he will call them before the Senate HELP Committee",
+      "summary": "The incoming chair wrote to Musk, Zuckerberg, Altman, Amodei, Pichai and Nadella about job, privacy, mental-health and loss-of-control risks, opening a Senate track with no date yet alongside the House's Feb. 9 hearing.",
+      "date": "2026-12-29",
+      "links": [
+        {
+          "title": "Sanders letter to AI CEOs",
+          "url": "https://www.sanders.senate.gov/wp-content/uploads/Letter-from-Senator-Sanders-to-AI-CEOs.pdf"
+        },
+        {
+          "title": "Sanders press release",
+          "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Safety training can make later misbehavior less visible in chain-of-thought",
+      "summary": "Across 684 RL runs, whether a learned behavior gets verbalized depended on how likely the model was to mention it beforehand, and safety alignment could make targeted behaviors 83% less likely to be verbalized if they re-emerged.",
+      "date": "2026-12-31",
+      "links": [
+        {
+          "title": "What Goes Unsaid Before RL Remains Unsaid After RL (arXiv)",
+          "url": "https://arxiv.org/abs/2612.48528"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Head-to-head test finds no evidence Chinese open-weight models are malicious",
+      "summary": "A single-author study of five Chinese and five US models saw no seeded credentials sent to unrelated hosts and no Chinese model hijacked by published prompt injections, though some behavioral differences remained, which bears on origin-based bans.",
+      "date": "2026-12-28",
+      "links": [
+        {
+          "title": "Should Chinese Open-Weight Models Be Trusted in Production? (arXiv)",
+          "url": "https://arxiv.org/abs/2612.45073"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "Researcher says Claude Desktop sent private chat titles to a fraud-detection vendor",
+      "summary": "Published cache files appear to show chat titles, account IDs and device fingerprints going to Sift through an Anthropic subdomain; the title claim was not yet independently established and Anthropic had not answered it as of Dec. 31.",
+      "date": "2026-12-31",
+      "links": [
+        {
+          "title": "MLQ: Researcher publishes Claude Desktop cache",
+          "url": "https://mlq.ai/news/researcher-publishes-claude-desktop-cache-showing-sift-science-tracker-received-plaintext-chat-titles/"
+        },
+        {
+          "title": "JFeed: What is and isn't verified",
+          "url": "https://www.jfeed.com/tech/anthropic-claude-privacy-tracking-concerns"
+        }
+      ]
+    },
+    {
+      "tag": "Policy",
+      "title": "South Korea says companies remain responsible for what their AI agents do with personal data",
+      "summary": "New privacy-regulator guidance interpreting existing law keeps liability with the business even when an agent acts autonomously and calls for human approval of risky or irreversible actions.",
+      "date": "2026-12-28",
+      "links": [
+        {
+          "title": "FourWeekMBA: PIPC agent guide explained",
+          "url": "https://fourweekmba.com/korea-ai-agent-privacy-guide-price-search-agent-must-not-see-address-pipc/"
+        },
+        {
+          "title": "Geekiki: Companies, not users, answer for agent errors",
+          "url": "https://geekiki.com/blog/coreia-do-sul-empresa-responde-erro-agente-ia-dados-pessoais-pipc?lang=en"
+        }
+      ]
+    },
+    {
+      "tag": "Lawsuit",
+      "title": "Judge refuses to reinstate Meta workers who say AI tools targeted them for layoffs",
+      "summary": "Judge Orrick denied a preliminary injunction for 25 former employees, finding they had shown neither irreparable harm nor that leave drove their selection, an early test of AI-assisted employment decisions.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "Investing.com: Judge rejects reinstatement bid",
+          "url": "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721"
+        },
+        {
+          "title": "CASRAI: Details of the 21-page order",
+          "url": "https://casrai.org/news/meta-ai-layoffs-injunction-denied-21-workers-names-2026"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Information a model is trained to hide can resurface after unrelated-entity practice",
+      "summary": "Even when edited models gave identical replacement answers, later practice on other entities often restored the original facts, so matching outputs are weak evidence that knowledge was removed.",
+      "date": "2026-12-31",
+      "links": [
+        {
+          "title": "Language Models Remember What They Are Trained to Hide (arXiv)",
+          "url": "https://arxiv.org/abs/2612.48449"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "Quantization can change how readily open models give in to users, unnoticed by accuracy tests",
+      "summary": "An audit of 61 quantized Llama and Qwen files found shifts in susceptibility to a user's wrong suggestion that accuracy scores largely hid, arguing for behavioral audits of redistributed open-weight variants.",
+      "date": "2026-12-31",
+      "links": [
+        {
+          "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure (arXiv)",
+          "url": "https://arxiv.org/abs/2612.47715"
+        }
+      ]
+    },
+    {
+      "tag": "Paper",
+      "title": "One successful jailbreak attempt often does not reproduce",
+      "summary": "In tests on open-weight 7B chat models, prompts scored as jailbreaks worked again only 63–74% of the time while scored failures worked 20–25% of the time, undermining single-sample attack success rates.",
+      "date": "2026-12-27",
+      "links": [
+        {
+          "title": "Evolutionary Red Teaming of Open-Weight Chat Models (arXiv)",
+          "url": "https://arxiv.org/abs/2612.44038"
+        }
+      ]
+    },
+    {
+      "tag": "News",
+      "title": "OpenAI Foundation passes $1B in signed grants, but most is still unpaid",
+      "summary": "The commitments to 200+ groups, including AI safety and resilience work, arrived about three months early, yet only around a third has been paid and future funding depends on selling OpenAI shares.",
+      "date": "2026-12-30",
+      "links": [
+        {
+          "title": "AgentLocker: Goal hit early, most still unpaid",
+          "url": "https://agentlocker.ai/news/openai-foundation-hits-1-billion-grant-goal-early-but-most-is-still-unpaid"
+        },
+        {
+          "title": "Trend and Ticker: Foundation grants pass $1B",
+          "url": "https://trendandticker.com/news/technology/2026-12-30/openai-foundation-signs-1-billion-grants-three-months-early"
+        }
+      ]
+    }
+  ]
+}
